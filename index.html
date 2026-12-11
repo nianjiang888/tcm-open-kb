@@ -569,6 +569,30 @@ g.n:hover .egbox{stroke:#191921 !important;filter:drop-shadow(0 2px 6px rgba(20,
 .hlp-bd .sw{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .hlp-bd .hlp-stage{background:#f6f8fa;border:1px dashed #c9d4dd;border-radius:10px;padding:12px 16px;margin:10px 0;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.7;color:#2a4a63}
 .hlp-bd code{background:#f0eeea;border-radius:4px;padding:1px 5px;font-size:12px}
+/* 第78步：下载典籍区（列出 40 部有正文典籍，逐本下载逐字原文 JSON） */
+.dl-mask{position:fixed;inset:0;background:rgba(18,17,26,.55);z-index:9998;display:none;align-items:center;justify-content:center;padding:24px}
+.dl-mask.on{display:flex}
+.dl-box{background:var(--card);border-radius:18px;max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;box-shadow:0 24px 70px rgba(0,0,0,.35);overflow:hidden}
+.dl-hd{display:flex;align-items:center;gap:12px;padding:18px 24px;border-bottom:1px solid var(--line);background:linear-gradient(135deg,#1c1c2e,#2f2742)}
+.dl-hd h2{margin:0;font-size:18px;color:#fff;font-weight:650;letter-spacing:.4px}
+.dl-hd .dl-sub{font-size:12px;color:#c8c4da;flex:1}
+.dl-hd .dl-x{cursor:pointer;color:#e4e0f0;font-size:22px;line-height:1;border:1px solid #4a4468;border-radius:8px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;background:transparent}
+.dl-hd .dl-x:hover{background:rgba(255,255,255,.12)}
+.dl-search{padding:14px 22px 6px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line)}
+.dl-search input{flex:1;border:1px solid var(--line);border-radius:9px;padding:8px 12px;font-size:13px;background:#fff;color:var(--ink);outline:none}
+.dl-search input:focus{border-color:#0f7b8a}
+.dl-search .dl-count{font-size:12px;color:var(--soft);white-space:nowrap}
+.dl-list{overflow-y:auto;padding:8px 22px 20px}
+.dl-note{padding:12px 24px;background:#faf3e3;border-top:1px solid #ecdcb8;color:#7a5a20;font-size:12px;line-height:1.6}
+.dl-row{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:10px;margin:6px 0;background:#f7f6f2;border:1px solid var(--line);transition:background .12s}
+.dl-row:hover{background:#eef1f5}
+.dl-row .dl-name{font-size:14px;font-weight:650;color:#1c1c2e;flex:1;cursor:pointer}
+.dl-row .dl-name:hover{color:#0f7b8a;text-decoration:underline}
+.dl-row .dl-era{font-size:11.5px;color:var(--soft);white-space:nowrap;max-width:120px;overflow:hidden;text-overflow:ellipsis}
+.dl-row .dl-stat{font-size:11px;color:#4a4270;white-space:nowrap;font-variant-numeric:tabular-nums}
+.dl-row .dl-dl{flex:none;border:1px solid #0f7b8a;color:#0f7b8a;background:transparent;border-radius:8px;padding:5px 11px;font-size:12px;cursor:pointer;font-weight:600}
+.dl-row .dl-dl:hover{background:#0f7b8a;color:#fff}
+.dl-row .dl-dl:active{transform:scale(.97)}
 </style>
 </head>
 <body>
@@ -594,6 +618,7 @@ g.n:hover .egbox{stroke:#191921 !important;filter:drop-shadow(0 2px 6px rgba(20,
     <button class="btn" id="b-chain">证-法-方-药链</button>
     <button class="btn" id="b-gate">投稿闸门</button>
     <button class="btn" id="b-help" onclick="openHelp()">? 使用说明</button>
+    <button class="btn primary" id="b-dl" onclick="openBookDownload()" title="下载典籍逐字原文">下载典籍</button>
   </div>
   <div class="crumb" id="crumb"></div>
   <div class="layout">
@@ -738,6 +763,23 @@ g.n:hover .egbox{stroke:#191921 !important;filter:drop-shadow(0 2px 6px rgba(20,
 <h3>五、数据来源与边界</h3>
 <p>优先采用 IMA 知识库与用户提供的全本 txt，逐字照录，附出处。方剂组成、主治、医论均来自原文，非个性化建议。弱关联与待考项在统计条里单独计数，便于判断可信度。本库用于文献检索与学习，<b>不作为个体诊疗依据</b>。</p>
     </div>
+  </div>
+</div>
+
+<!-- 第78步：下载典籍区 -->
+<div class="dl-mask" id="dlMask" onclick="if(event.target===this)closeBookDownload()">
+  <div class="dl-box">
+    <div class="dl-hd">
+      <h2>下载典籍</h2>
+      <span class="dl-sub">40 部有正文的古籍 · 逐字原文 JSON</span>
+      <span class="dl-x" onclick="closeBookDownload()" title="关闭">×</span>
+    </div>
+    <div class="dl-search">
+      <input id="dlQ" placeholder="按书名 / 朝代筛选…" autocomplete="off">
+      <span class="dl-count" id="dlCount"></span>
+    </div>
+    <div class="dl-list" id="dlList"></div>
+    <div class="dl-note">每部书一个 JSON，键为条目 id、值为逐字正文（含卷目与前后篇顺序）。离线可用、可二次整理；本库只做文献检索与学习，<b>不作为个体诊疗依据</b>。</div>
   </div>
 </div>
 
@@ -2370,6 +2412,7 @@ async function renderReadView(id){
       '<div class="rv-tools">'+
         '<button class="rv-btn" onclick="goType(\'book\')">← 回著作体系</button>'+
         '<button class="rv-btn" onclick="goOverview()">总纲</button>'+
+        '<button class="rv-btn" onclick="downloadBook(\''+id+'\')" title="下载本书全部逐字原文（JSON）">⤓ 下载本书 JSON</button>'+
         '<span class="rv-pos">共 '+entries.length+' 篇</span>'+
       '</div>'+
       '<div class="read-view'+(on('d-fan')?' rv-fan':'')+(on('d-py')?'':' rv-nopy')+'">'+
@@ -2873,6 +2916,61 @@ async function doSearch(){
 function openHelp(){const m=$('hlpMask');if(m)m.classList.add('on')}
 function closeHelp(){const m=$('hlpMask');if(m)m.classList.remove('on')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeHelp()});
+
+// ===== 第78步：下载典籍区 =====
+// 数据来源：NODES 中 type==='book' 的节点 + entry_book 边实时统计篇数。
+// 字数不在 NODES/EDGES 里（正文外置到 corpus），所以这里只展示「篇数」，不编造字数。
+// 下载 URL 与正文同源：data/corpus/<bookId>.json（build.py 生成、fetchCorpus 加载的就是它）。
+function collectDownloadBooks(){
+  const arr=[];
+  NODES.forEach(n=>{
+    if(n.type!=='book')return;
+    // 与 renderType 卡片同口径：book 节点的入边里 entry_book 数即本篇数
+    const parts=(adj[n.id]||[]).filter(p=>p.edge.type==='entry_book'&&p.dir==='in').length;
+    if(!parts)return;          // 没有正文条目的著作不进下载区
+    arr.push({id:n.id,name:n.name,era:n.era||'',year:n.year||0,parts:parts});
+  });
+  // 按年代排序（无年代的排最后），再按名称
+  arr.sort((a,b)=>{
+    const ya=a.year||0,yb=b.year||0;
+    if(ya!==yb)return ya-yb;
+    return String(a.name).localeCompare(String(b.name),'zh');
+  });
+  return arr;
+}
+function openBookDownload(){
+  const m=$('dlMask');if(!m)return;
+  const list=$('dlList');
+  const books=collectDownloadBooks();
+  const q=(($('dlQ')&&$('dlQ').value||'').trim().toLowerCase());
+  const shown=books.filter(b=>{
+    if(!q)return true;
+    const hay=((b.name||'')+' '+(b.era||'')).toLowerCase();
+    return hay.indexOf(q)>=0;
+  });
+  list.innerHTML=shown.map(b=>
+    '<div class="dl-row">'+
+      '<span class="dl-name" onclick="closeBookDownload();goNode(\''+b.id+'\')">'+esc(T(b.name))+'</span>'+
+      '<span class="dl-era">'+esc(b.era||'')+(b.year?' · '+(b.year<0?'前'+(-b.year):b.year):'')+'</span>'+
+      '<span class="dl-stat">'+b.parts+' 篇</span>'+
+      '<button class="dl-dl" onclick="downloadBook(\''+b.id+'\')">下载 JSON</button>'+
+    '</div>').join('')||'<div class="read-empty" style="padding:24px 10px">没有匹配的典籍。</div>';
+  const c=$('dlCount');if(c)c.textContent='共 '+shown.length+' 部';
+  m.classList.add('on');
+  const qi=$('dlQ');if(qi){qi.focus();qi.oninput=()=>openBookDownload();}
+}
+function closeBookDownload(){const m=$('dlMask');if(m)m.classList.remove('on')}
+function downloadBook(bookId){
+  // 走与正文同源的路径，离线版同样能下（file:// 下用 a[download] 触发）
+  const a=document.createElement('a');
+  a.href='data/corpus/'+bookId+'.json';
+  a.download=(bookId+'.json');
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(()=>a.remove(),500);
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeBookDownload()});
+
 
 $('q').addEventListener('input',doSearch);
 $('q').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});
