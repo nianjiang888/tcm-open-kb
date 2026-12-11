@@ -2,9 +2,9 @@
 
 > 两千年的中医典籍散落在纸页之间，彼此的关联藏在字里行间。现在让机器帮我们"看见"方、药、证、法之间那张隐藏的网络。
 
-**在线阅读（当前）**：https://tcm-open-kb.app.workbuddy.host/?sharecode=RJGE4NAPQQ
+**在线阅读（无需口令）**：https://nianjiang888.github.io/tcm-open-kb/
 
-**GitHub Pages**：https://<你的账号>.github.io/tcm-open-kb/ （仓库开启 Pages 后可用）
+**备用入口（需 sharecode）**：https://tcm-open-kb.app.workbuddy.host/?sharecode=RJGE4NAPQQ
 
 **数据许可**：CC BY-NC-SA 4.0　|　**当前版本**：v2.55
 
@@ -226,7 +226,7 @@
 
 ```bash
 # 1. 克隆
-git clone https://github.com/你的账号/tcm-open-kb.git
+git clone https://github.com/nianjiang888/tcm-open-kb.git
 cd tcm-open-kb
 
 # 2. 本地起服务（纯静态，无依赖）
