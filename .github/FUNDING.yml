@@ -1,7 +1,4 @@
-# GitHub Sponsors / 爱发电入口
-# 把下面的占位替换成自己的账号；全部留空则侧边栏不显示 Sponsor 按钮。
-# github: [你的 GitHub 用户名]
-# custom: ["https://afdian.com/a/你的爱发电ID", "https://你的其他赞助页"]
-
-github: []
-custom: []
+# GitHub Sponsors 入口（需在 GitHub 后台开通 Sponsors 才能真正收款）
+github: [nianjiang888]
+# 爱发电等自定义赞助页，开通后取消注释并填自己的 ID
+# custom: ["https://afdian.com/a/你的ID"]
