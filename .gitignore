@@ -1,0 +1,20 @@
+# 构建中间产物（每次重建都会生成，不入仓）
+/中医开放知识库-关系网络.html
+
+# 本地服务 / 调试日志
+*.log
+_*.sha
+_dbg*.js
+_diag*.js
+shot_*.js
+
+# 备份与临时
+*.bak
+*.bak*
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

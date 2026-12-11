@@ -1,0 +1,25 @@
+{
+ "principle": "公有领域古籍可用原文；现代出版物只登记出处与教材线索，不全文搬运；民间验方只做索引不逐条公开处方。",
+ "sources": [
+  {
+   "path": "C:/Users/admin/.workbuddy/skills/shanghan-zhizhang",
+   "used": "14判断点/32知识依据/版本源流/合规红线",
+   "license": "本机技能包"
+  },
+  {
+   "path": "E:/Skills/tcm/tcm-diagnostic-thinking",
+   "used": "34证型/红旗症状/四诊提示",
+   "license": "本机技能包，源《中医诊断学》第4版教材"
+  },
+  {
+   "path": "E:/Skills/tcm/huatuo-1.0.0",
+   "used": "339验方统计索引",
+   "license": "本机技能包，民间食疗方"
+  },
+  {
+   "path": "IMA/各类项目/中医知识库",
+   "used": "11套丛书+7本教材，登记为后续扩展来源，阶段一未取全文",
+   "license": "版权状态复杂，须逐本核实后方可纳入"
+  }
+ ]
+}
