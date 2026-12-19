@@ -1,1 +1,465 @@
-PCFET0NUWVBFIGh0bWw+DQo8aHRtbCBsYW5nPSJ6aC1DTiI+DQo8aGVhZD4NCjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4NCjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsaW5pdGlhbC1zY2FsZT0xIj4NCjx0aXRsZT7mnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQgLSDmnaHnm64gfCDkuK3ljLvlvIDmlL7nn6Xor4blupM8L3RpdGxlPg0KPG1ldGEgbmFtZT0iZGVzY3JpcHRpb24iIGNvbnRlbnQ9IuaenOWunuiPnOiwt+emgeW/jOW5tuayu+esrOS6jOWNgeS6lCDigJTigJQg5p2h55uu5Y6f5paH56+H55uu77yM5Ye66Ieq44CK5Yy75a6X6YeR6Ym044CL5Y235LiJXOaenOWunuiPnOiwt+emgeW/jOW5tuayu+esrOS6jOWNgeS6lO+8iOeUqOaIt+aPkOS+m+WFqOacrMK3R0JLIOmAkOWtl++8jF9zdGVwNjAg5Z+65YeG77yJ44CC6YCQ5a2X5Y6f5paH44CB5LiK5LiL5paH5YWz57O75LiO5YmN5ZCO56+H5Y+v5p+l44CCIj4NCjxtZXRhIG5hbWU9ImtleXdvcmRzIiBjb250ZW50PSLkuK3ljLss5p2h55uuLOaenOWunuiPnOiwt+emgeW/jOW5tuayu+esrOS6jOWNgeS6lCzkuK3ljLvlj6TnsY0s55+l6K+G5Zu+6LCxIj4NCjxsaW5rIHJlbD0iY2Fub25pY2FsIiBocmVmPSJodHRwczovL25pYW5qaWFuZzg4OC5naXRodWIuaW8vdGNtLW9wZW4ta2Ivbm9kZS9FTi1ZWkpKMDQyLeaenOWunuiPnOiwt+emgeW/jOW5tuayu+esrOS6jOWNgeS6lC5odG1sIj4NCjxsaW5rIHJlbD0iaWNvbiIgaHJlZj0iZGF0YTosIj4NCjxzY3JpcHQgdHlwZT0iYXBwbGljYXRpb24vbGQranNvbiI+eyJAY29udGV4dCI6ICJodHRwczovL3NjaGVtYS5vcmciLCAiQHR5cGUiOiAiU2Nob2xhcmx5QXJ0aWNsZSIsICJoZWFkbGluZSI6ICLmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQiLCAiZGVzY3JpcHRpb24iOiAi5p6c5a6e6I+c6LC356aB5b+M5bm25rK756ys5LqM5Y2B5LqUIOKAlOKAlCDmnaHnm67ljp/mlofnr4fnm67vvIzlh7roh6rjgIrljLvlrpfph5HpibTjgIvljbfkuIlcXOaenOWunuiPnOiwt+emgeW/jOW5tuayu+esrOS6jOWNgeS6lO+8iOeUqOaIt+aPkOS+m+WFqOacrMK3R0JLIOmAkOWtl++8jF9zdGVwNjAg5Z+65YeG77yJ44CC6YCQ5a2X5Y6f5paH44CB5LiK5LiL5paH5YWz57O75LiO5YmN5ZCO56+H5Y+v5p+l44CCIiwgImFydGljbGVTZWN0aW9uIjogIuWMu+Wul+mHkemJtOWNt+ebriIsICJrZXl3b3JkcyI6ICLkuK3ljLss5Y+k57GNLOWOn+aWhyzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQiLCAiaXNQYXJ0T2YiOiB7IkB0eXBlIjogIkNyZWF0aXZlV29yayIsICJuYW1lIjogIuS4reWMu+W8gOaUvuefpeivhuW6kyIsICJ1cmwiOiAiaHR0cHM6Ly9uaWFuamlhbmc4ODguZ2l0aHViLmlvL3RjbS1vcGVuLWtiLyJ9fTwvc2NyaXB0Pg0KPHN0eWxlPg0KYm9keXttYXJnaW46MDtmb250LWZhbWlseToiTm90byBTYW5zIENKSyBTQyIsIk1pY3Jvc29mdCBZYUhlaSIsc2Fucy1zZXJpZjtiYWNrZ3JvdW5kOiNmNmY1ZjE7Y29sb3I6IzE5MTkyMTtsaW5lLWhlaWdodDoxLjc1fQ0KLndyYXB7bWF4LXdpZHRoOjg2MHB4O21hcmdpbjowIGF1dG87cGFkZGluZzoyOHB4IDIwcHggNjBweH0NCmhlYWRlcntib3JkZXItYm90dG9tOjFweCBzb2xpZCAjZGVkY2Q2O3BhZGRpbmctYm90dG9tOjE2cHg7bWFyZ2luLWJvdHRvbToyMnB4fQ0KLmtpY2tlcntmb250LXNpemU6MTNweDtjb2xvcjojNzE3MTdmO21hcmdpbjowIDAgNHB4fQ0KaDF7Zm9udC1zaXplOjI2cHg7bWFyZ2luOjAgMCA2cHg7Zm9udC13ZWlnaHQ6NjAwfQ0KLm1ldGF7Zm9udC1zaXplOjEzcHg7Y29sb3I6IzcxNzE3Zn0NCmgye2ZvbnQtc2l6ZToxNnB4O21hcmdpbjoyNnB4IDAgMTBweDtmb250LXdlaWdodDo2MDA7Ym9yZGVyLWxlZnQ6M3B4IHNvbGlkICMyZjg1NWE7cGFkZGluZy1sZWZ0OjhweH0NCmRse2Rpc3BsYXk6Z3JpZDtncmlkLXRlbXBsYXRlLWNvbHVtbnM6MTA0cHggMWZyO2dhcDo2cHggMTRweDttYXJnaW46MDtmb250LXNpemU6MTRweH0NCmR0e2NvbG9yOiM3MTcxN2Z9DQpkZHttYXJnaW46MDt3b3JkLWJyZWFrOmJyZWFrLXdvcmR9DQoucmVse21hcmdpbjowO3BhZGRpbmc6MDtsaXN0LXN0eWxlOm5vbmV9DQoucmVsIGxpe3BhZGRpbmc6NXB4IDA7Ym9yZGVyLWJvdHRvbToxcHggZGFzaGVkICNlM2UxZGI7Zm9udC1zaXplOjE0cHh9DQoucmVsIC5ydHtjb2xvcjojNzE3MTdmO2Rpc3BsYXk6aW5saW5lLWJsb2NrO21pbi13aWR0aDoxMTJweH0NCi5yZWwgYXtjb2xvcjojMmY4NTVhO3RleHQtZGVjb3JhdGlvbjpub25lfQ0KLnJlbCBhOmhvdmVye3RleHQtZGVjb3JhdGlvbjp1bmRlcmxpbmV9DQouYm9keXtmb250LXNpemU6MTVweDt3aGl0ZS1zcGFjZTpwcmUtd3JhcDt3b3JkLWJyZWFrOmJyZWFrLXdvcmQ7YmFja2dyb3VuZDojZmZmO2JvcmRlcjoxcHggc29saWQgI2UzZTFkYjtib3JkZXItcmFkaXVzOjEwcHg7cGFkZGluZzoxOHB4IDIwcHh9DQoubm90ZXtmb250LXNpemU6MTNweDtjb2xvcjojNzE3MTdmO2JhY2tncm91bmQ6I2ZmZjhlNjtib3JkZXItbGVmdDozcHggc29saWQgI2I3NzkxZjtwYWRkaW5nOjEwcHggMTRweDtib3JkZXItcmFkaXVzOjAgOHB4IDhweCAwO21hcmdpbjoxOHB4IDB9DQpmb290ZXJ7bWFyZ2luLXRvcDozNHB4O3BhZGRpbmctdG9wOjE2cHg7Ym9yZGVyLXRvcDoxcHggc29saWQgI2RlZGNkNjtmb250LXNpemU6MTNweDtjb2xvcjojNzE3MTdmfQ0KYXtjb2xvcjojMmY4NTVhfQ0KPC9zdHlsZT4NCjwvaGVhZD48Ym9keT48ZGl2IGNsYXNzPSJ3cmFwIj4NCjxoZWFkZXI+DQo8cCBjbGFzcz0ia2lja2VyIj7mnaHnm64gwrcg5Lit5Yy75byA5pS+55+l6K+G5bqTPC9wPg0KPGgxPuaenOWunuiPnOiwt+emgeW/jOW5tuayu+esrOS6jOWNgeS6lDwvaDE+DQo8cCBjbGFzcz0ibWV0YSI+6IqC54K5IElEIEVOLVlaSkowNDIg772cIOaVsOaNruiuuOWPryBDQyBCWS1OQy1TQSA0LjAg772cIOmAkOWtl+WOn+aWh+S4jeWBmuiviueWl+S+neaNrjwvcD4NCjwvaGVhZGVyPg0KPGgyPuWfuuacrOS/oeaBrzwvaDI+PGRsPg0KPGR0PnNvdXJjZTwvZHQ+PGRkPuOAiuWMu+Wul+mHkemJtOOAi+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupTvvIjnlKjmiLfmj5DkvpvlhajmnKzCt0dCSyDpgJDlrZfvvIxfc3RlcDYwIOWfuuWHhu+8iTwvZGQ+DQo8ZHQ+Y2F0ZWdvcnk8L2R0PjxkZD7ljLvlrpfph5HpibTCt+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQ8L2RkPg0KPGR0PmVudHJ5X3R5cGU8L2R0PjxkZD7ljLvlrpfph5HpibTljbfnm648L2RkPg0KPGR0PmxheWVyPC9kdD48ZGQ+57uP5YW4PC9kZD4NCjwvZGw+DQo8aDI+6YCQ5a2X5Y6f5paHPC9oMj4NCjxkaXYgY2xhc3M9ImJvZHkiPuOAkOmjn+ivuOaenOS4reavkuayu+S5i+aWueOAkQ0K5bGe5oCn77ya54yq6aqo77yI54WG6buR77yJIA0K5Y+z5LiA5ZGz77yM5Li65pyr77yM5rC05pyN5pa55a+45YyV44CC5Lqm5rK76ams6IKd5Y+K5ryP6ISv562J5q+S44CCIA0K44CQ5pa56Kej44CRIA0K5Lul54yq6aqo5rK75p6c5a2Q5q+S77yM54mp5oCn55u45Yi25L2/54S244CC5rK76ams6IKd5q+S6ICF77yM5Lul54yq55Wc5bGe5rC077yM6ams55Wc5bGe54Gr77yM5q2k5rC04pah54Gr5LmLIA0K5LmJ5Lmf44CC5rK75ryP6ISv5q+S6ICF77yM5Lqm6aqo6IKJ55u45oSf5LmL5LmJ6ICz44CCIA0KQEBAIA0K5pyo6ICz6LWk6Imy5Y+K5Luw55Sf6ICF5Yu/6aOf44CC6I+M5Luw5Y236ICF5Y+K6LWk6Imy6ICF77yM5LiN5Y+v6aOf44CCIA0K44CQ5rOo44CRIA0K5pyo6ICz6K+46I+M77yM55qG6KaG5Y236ICM55Sf77yM6Iul5Luw5Y236ICM55Sf77yM5b2i6Imy55qG5byC77yM5b+F5pyJ5q+S5Lmf77yM5pWF5LiN5Y+v6aOf44CCIA0KQEBAIA0KDQombHQ755uu5b2VJmd0O+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQNCiZsdDvnr4flkI0mZ3Q75rK76aOf6K+46I+M5Lit5q+S6Ze35Lmx5qyy5q275pa5DQoNCuOAgOOAgOOAkOayu+mjn+ivuOiPjOS4reavkumXt+S5seassuatu+aWueOAkQ0K5bGe5oCn77ya5Lq657Kq5rGB6aWu5LiA5Y2H77yb5Zyf5rWG6aWu5LiA5LqM5Y2H77yb5aSn6LGG5rWT54Wu5rGB6aWu77yb5pyN6K+45ZCQ44CB5Yip6I2v77yb5bm26Kej44CCIA0K44CQ6ZuG6Kej44CRIA0K5p2O4pah5puw77ya6Ze35Lmx5qyy5q2777yM5q+S5Zyo6IOD5Lmf77yM5pyN5ZCQ44CB5Yip6I2v5bm26Kej77yM5L2/5q+S5rCU5LiK5LiL5YiG5raI5Lmf44CCIA0KQEBAIA0K6aOf5p6r5qCR6I+M6ICM56yR5LiN5q2i77yM5rK75LmL5Lul5YmN5pa544CCIA0K44CQ6ZuG6Kej44CRIA0K5p2O4pah5puw77ya5b+D5Li756yR77yM56yR5LiN5q2i77yM5piv5q+S5rCU5YWl5b+D5Lmf44CC5Lul5YmN5pa55rK75LmL5YiZ6Kej6ICz44CCIA0KQEBAIA0K6K+v6aOf6YeO6IqL54Om5Lmx5qyy5q2777yM5rK75LmL5Lul5YmN5pa544CCIA0K44CQ6ZuG6Kej44CRIA0K5p2O4pah5puw77ya54Om5Ye65LqO6IK677yM54Om5Lmx5qyy5q2777yM5pWF55+l5q+S5rCU5YWl6IK65Lmf77yM5Lqm55So5YmN5pa544CCIA0KQEBAIA0K6JyA5qSS6Zet5Y+j6ICF5pyJ5q+S77yM6K+v6aOf5LmL5oif5Lq65ZK95ZaJ77yM5rCU55eF5qyy57ud77yM5oiW5ZCQ5LiL55m95rKr77yM6Lqr5L2T55e55Ya377yM5oCl5rK75LmL5pa5IA0KDQombHQ755uu5b2VJmd0O+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQNCiZsdDvnr4flkI0mZ3Q76IKJ5qGC54WO5rGB6aWu5LmLDQoNCuOAgOOAgOOAkOiCieahgueFjuaxgemlruS5i+OAkQ0K5bGe5oCn77ya77yb5aSa6aWu5YeJ5rC05LiA44CB5LqM5Y2H77yb5oiW6aOf6JKc77yb5oiW5rWT54Wu6LGJ6aWu5LmL77yb5bm26Kej44CCIA0K44CQ5pa56Kej44CRIA0K6JyA5qSS5ZGz6L6b6L6j77yM5oCn54Ot5pyJ5q+S77yM6Zet5Y+j6ICF5YW25q+S5pu06IOc44CC5aaC5qGC5LiO6JKc77yM55qG5aSn6L6b5aSn54Ot5LmL54mp77yM6YCa6KGA6ISJ6L6f6YKqIA0K56e977yM5Lul54Ot5rK754Ot77yM5piv5LuO5rK75LmL5rOV5Lmf44CC5Ya35rC05riF5YeJ6Kej54Ot77yM5Zyw5rWG5b6X5Zyf5rCU77yM5Lul5LiH54mp5pys5LmO5Zyf77yM5Lqm6I6r5LiNIA0K5aSN5b2S5LqO5Zyf77yM6KeB5Zyf5YiZ5q+S5bey5YyW55+j44CC6aWu6LGJ5rGB6ICF77yM5ZCQ5Lul5Y675YW25q+S5Lmf44CCIA0KQEBAIA0K5q2j5pyI5Yu/6aOf4pah77yM5Luk5Lq66Z2i55Sf5ri46aOO44CCIA0K44CQ5rOo44CRIA0K4pah5ZGz6L6b5pWj77yM6YCa6Ziz5rCU6ICM6LWw5aS06Z2i77yM6aOf55Sf4pah6L+H5LqO5Y+R5pWj77yM5pWF6Z2i55Sf5ri46aOO44CCIA0KQEBAIA0K5LqM5pyI5Yu/6aOf6JO877yM5Lyk5Lq66IK+44CCIA0K44CQ5rOo44CRIA0K6JO85ZGz6L6b5pWj77yM6L6b6IO96LWw6IK+77yM5LqM5pyI5Y2v5pyo5Li75Luk77yM6IK+5Li76Zet6JeP77yM6Iul6aOf5LmL5YiZ5Lyk6IK+77yM5pWF5puw77ya5Yu/6aOf44CCIA0KQEBAIA0K5LiJ5pyI5Yu/6aOf5bCP6JKc77yM5Lyk5Lq65b+X5oCn44CCIA0K44CQ5rOo44CRIA0K6JKc6L6b54Ot5pyJ5q+S77yM5aS65rCU5Lyk56We77yM5LiJ5pyI6Ziz5rCU55ub77yM5pWF5Yu/6aOf44CCIA0KQEBAIA0K5Zub5pyI44CB5YWr5pyI5Yu/6aOf6IOh6I2977yM5Lyk5Lq656We44CCIA0K44CQ5rOo44CRIA0K6IOh6I296L6b5rip5byA56qN77yM5Zub5pyI6Ziz5rCU55ub77yM5YWr5pyI6Zi05rCU5pWb77yM6Iul6aOf5q2k6L6b5pWj5LmL5ZGz77yM5b+F5Lyk56We5Lmf44CCIA0KQEBAIA0K5LqU5pyI5Yu/6aOf6Z+t77yM5Luk5Lq65LmP5rCU5Yqb44CCIA0K44CQ5rOo44CRIA0K6Z+t5pil6aOf5YiZ6aaZ77yM5aSP6aOf5YiZ6Iet77yM5piv5pyI6aOf5LmL5YiZ5LmP5rCU5Yqb44CCIA0KQEBAIA0K5LqU5pyI5LqU5pel77yM5Yu/6aOf5YiH55Sf6I+c77yM5Y+R55m+55eF44CCIA0K44CQ5rOo44CRIA0K5LqU5pyI5LqU5pel77yM5aSp5Lit6IqC77yM5piv5pel57qv6Ziz77yM5Lq65b2T5YW76Ziz5Lul6aG65pe277yM6Iul6aOf55Sf6I+c77yM5piv5LyQ5aSp5ZKM77yM5pWF55m+55eF5Y+R54SJIA0K44CCIA0KQEBAIA0K5YWt5pyI44CB5LiD5pyI5Yu/6aOf6Iyx6JC477yM5Lyk56We5rCU44CCIA0K44CQ5rOo44CRIA0K6Iyx6JC46L6b54Ot6LWw5rCU77yM5YWt5pyI6Ziz5rCU55ub5byg77yM5LiD5pyI6Zi05b6u5bCG5pWb77yM6Iul6aOf5q2k6L6b54Ot5LmL5ZGz77yM5pyJ5Lyk56We5rCU5Lmf44CCIA0KQEBAIA0K5YWr5pyI44CB5Lmd5pyI5Yu/6aOf5aec77yM5Lyk5Lq656We44CCIA0K44CQ5rOo44CRIA0K5aec5oCn54Ot77yM5ZGz6L6b6L6j77yM5YWr44CB5Lmd5Lik5pyI77yM56eL5Li75pS25pWb77yM6L+H5LqO6L6b5pWj77yM5pWF5Lyk5Lq65LmL56We44CC5pyx5a2Q5pmm5bq15LqR77ya56eLIA0K6aOf5aec77yM5aSt5Lq65aSp5bm077yM6LCT5YW26L6b6LWw5rCU5rO76IK65Lmf44CCIA0KQEBAIA0K5Y2B5pyI5Yu/6aOf5qSS77yM5o2f5Lq65b+D77yM5Lyk5Lq66ISJ44CCIA0K44CQ5rOo44CRIA0K5qSS5oCn54Ot77yM5ZGz6L6b6L6j77yM5Y2B5pyI6Ziz5rCU5bC95pWb77yM6Iul6aOf5q2k6L6b54Ot5LmL5ZGz77yM5b+F5o2f5b+D5Lyk6ISJ44CCIA0KQEBAIA0K5Y2B5pyI5Yu/6aOf6KKr6Zyc55Sf6I+c77yM5Luk5Lq66Z2i5peg5YWJ77yM55uu5rap77yM5b+D55eb77yM6IWw55a877yM5oiW5Y+R5b+D55af77yM55af5Y+R5pe277yM5omL6Laz5Y2B5oyHIA0K54iq55qG6Z2S5Zuw6JCO44CCIA0K44CQ5rOo44CRIA0K44CO6YGT6JeP44CP5LqR77ya5YWt6Zi05LmL5pyI77yM5LiH54mp6Iez5q2k77yM5b2S5qC55aSN5ZG977yM5Lul5b6F5p2l5aSN77yM5LiN5Y+v6aOf5a+S5Ya377yM55Sf6I+c5oCn5Ya377yMIA0K57uP6Zyc5YiZ5a+S77yM6Iul6aOf5q2k77yM5piv5LyQ5aSp5ZKM77yM5pWF5pyJ5q2k562J6K+B44CCIA0KQEBAIA0K5Y2B5LiA5pyI44CB5Y2B5LqM5pyI5Yu/6aOf6Jak77yM5Luk5Lq65aSa5raV5ZS+44CCIA0K44CQ5rOo44CRIA0K6Jak5ZGz6L6b5pWj6LWw6IK65rCU77yM6aOf5LmL5Luk5Lq65aSa5raV5ZS+44CCIA0KQEBAIA0K5Zub5a2j5Yu/6aOf55Sf6JG177yM5Luk5Lq66aWu6aOf5LiN5YyW77yM5Y+R55m+55eF77yM6Z2e5L2G6aOf5Lit77yM6I2v5Lit55qG5LiN5Y+v55So77yM5rex5a6c5oWO5LmL44CCIA0K44CQ5rOo44CRIA0K6IS+5pe65a+E5LqO5Zub5pe25LmL5a2j5pyI77yM55Sf6JG15ruR5Yip5Lyk6IS+77yM6Iul6aOf5LmL5YiZ6aWu6aOf5LiN5YyW77yM6ICM5Y+R55m+55eF44CCIA0KQEBAIA0K4pah6Z+t5Yid55Sf6Iq96ICF77yM6aOf5LmL5Lyk5Lq65b+D5rCU44CCIA0K44CQ5rOo44CRIA0K5Yid55Sf6Iq96ICF77yM5ZCr5oqR6YOB6ICM5pyq6YCP5Y+R77yM5pWF6aOf5Lyk5b+D5rCU44CCIA0KQEBAIA0K6aWu55m96YWS77yM6aOf55Sf6Z+t5Luk5Lq655eF5aKe44CCIA0K44CQ5rOo44CRIA0K6YWS5aSa5rm/77yM6Z+t5oCn54Ot77yM5rm/54Ot55u45ZCI77yM5Luk5Lq655eF5aKe44CCIA0KQEBAIA0K55Sf4pah5LiN5Y+v5YWx6Jyc6aOf5LmL5p2A5Lq677yM54us6aKX6JKc5byl55Sa44CCIA0K44CQ5rOo44CRIA0K4pah6JKc55qG5LiN5Y+v5YWx6Jyc6aOf77yM6Iul5YWx6aOf5Luk5Lq65Yip5LiL44CCIA0KQEBAIA0K5p6j5ZCI55Sf4pah6aOf5LmL77yM5Luk5Lq655eF44CCIA0K44CQ5oyJ44CRIA0K5q2k5LmJ5pyq6K+m44CCIA0KQEBAIA0K6aOf57OW6Jyc5ZCO77yM5Zub5pel5YaF6aOf55Sf4pah6Z+t77yM5Luk5Lq65b+D55eb44CCIA0K44CQ5rOo44CRIA0K6Jyc5LiO4pah5Y+K6Z+t44CB6JKc55qG55u45Y+N77yM6Jm96aOf6Jyc5ZCO5Zub5pel5YaF77yM54q55b+M5LmL77yM6Iul54qv5Luk5Lq65b+D55eb44CCIA0KQEBAIA0K55Sf4pah5ZKM6ZuE6bih55m954qs6IKJ6aOf5LmL77yM5Luk5Lq65LiD56qN57uP5bm05rWB6KGA44CCIA0K44CQ6ZuG5rOo44CRIA0K5p2O4pah5puw77ya5q2k55qG55Sf6aOO5Y+R54Gr5LmL54mp77yM6Iul5ZCI6aOf5YiZ6KGA5rCU5pu05reW5rqi5LiN5ZKM77yM5pWF5LiD56qN5rWB6KGA44CCIA0KQEBAIA0K5aSc6aOf6K+45aec44CB6JKc44CB4pah562J77yM5Lyk5Lq65b+D44CCIA0K44CQ5rOo44CRIA0K5q2k55qG6L6b54Ot6L6j54mp77yM5aSc5bGe6Zi05rCU77yM5Li75pS25pWb77yM5LiN5a6c6aOf6ICM6aOf5LmL77yM5YiZ5omw6Ziz5rCU77yM5pWF5puw77ya5Lyk5Lq65b+D44CCIA0KQEBAIA0K6Iqc6I+B5qC55aSa6aOf77yM5Luk5Lq65rCU6IOA44CCIA0K44CQ5rOo44CRIA0K5q2k6KiA5LiN5Y+v6L+H6aOf77yM6Iul6L+H6aOf5YiZ5Yqo5rCU6ICM6IOA5Lmf44CCIA0KQEBAIA0K6Jak5LiN5YWx54mb6IKJ5L2c576577yM6aOf5LmL5oiQ55iV55eF77yM6Z+t5Lqm54S244CCIA0K44CQ5rOo44CRIA0K6Jak44CB6Z+t5ZCM54mb6IKJ6aOf77yM55qG6Zq+4pah5YyW77yM56ev6ICM5LiN5raI77yM5YiZ5oiQ55eH55iV44CCIA0KQEBAIA0K6JO05aSa6aOf5Yqo55eU55eF44CCIA0K44CQ5rOo44CRIA0K6JO05oCn5ruR5pyJ5q+S77yM5ruR6ICM5piT5LiL77yM5pWF5Y+R55eU55eF44CCIA0KQEBAIA0K6YeO6Iuj5LiN5Y+v5ZCM6Jyc6aOf5LmL77yM5L2c5YaF55eU44CCIA0K44CQ5rOo44CRIA0K6YeO6Iuj5ZGz6Ium5oCn5a+S77yM6Iul5ZCM6Jyc6aOf77yM5b+F5oiQ5YaF55eU44CCIA0KQEBAIA0K55m96Iuj5LiN5Y+v5YWx6YWq5ZCM6aOf77yM5L2c4pah6Jmr44CCIA0K44CQ5rOo44CRIA0K55m96Iuj5ZGz6Ium5oCn5a+S77yM5Lmz6YWq5ZGz55SY5oCn54Ot77yM5LiA5a+S5LiA54Ot6ICM5oiQ5rm/77yM5rm/5oiQ5YiZ55Sf6Jmr77yM5pWF5puw77ya5LiN5Y+v6aOf44CCIA0KQEBAIA0K6buE55Oc6aOf5LmL5Y+R54Ot55eF44CCIA0K44CQ5rOo44CRIA0K6buE55Oc5aSa5rm/5pyJ5q+S44CC56iL5p6X5puw77ya5Yqo5a+S54Ot6Jma54Ot77yM5aSp6KGM54Ot55eF5Y+K55eF5ZCO77yM55qG5LiN5Y+v6aOf44CCIA0KQEBAIA0K6JG15b+D5LiN5Y+v6aOf77yM5Lyk5Lq677yM5Y+25bCk5Ya377yM6buE6IOM6LWk6IOM6LWk6IyO6ICF77yM5Yu/6aOf5LmL44CCIA0K44CQ5rOo44CRIA0K6JG15b+D5pyJ5q+S77yM6IOM5Y+25Y+N5bi45Lqm5pyJ5q+S77yM5LiN5Y+v6aOf44CCIA0KQEBAIA0K6IOh6I295LmF6aOf5LmL5Luk5aSa5b+Y44CCIA0K44CQ5rOo44CRIA0K6IOh6I296L6b5rip5byA56qN77yM5LmF6aOf6ICX5b+D6KGA77yM5pWF5Luk5Lq65aSa5b+Y44CCIA0KQEBAIA0K55eF5Lq65LiN5Y+v6aOf6IOh6I295Y+K6buE6Iqx6I+c44CCIA0K44CQ5rOo44CRIA0K6IOh6I296ICX5rCU77yM6buE6Iqx6I+c56C05rCU6ICX6KGA77yM55qG55eF5Lq65b+M6aOf44CCIA0KQEBAIA0K6IqL5LiN5Y+v5aSa6aOf77yM5Yqo55eF44CCIA0K44CQ5rOo44CRIA0K6IqL5rue5pyJ5q+S77yM5aSa6aOf5YiZ6IS+5Zuw6ICM6IOA55Sf77yM5pWF5oiS5aSa6aOf44CCIA0KQEBAIA0K5aaK5aig6aOf5aec77yM5Luk5a2Q5L2Z5oyH44CCIA0K44CQ5rOo44CRIA0K5L2Z5oyH77yM5omL5aSa5LiA5oyH5Lmf44CC5aec5b2i57G75oyH77yM54mp5oCn55u45oSf5aaC5q2k44CCIA0KQEBAIA0K6JO85aSa6aOf77yM5Y+R5b+D55eF44CC6JO85ZKM55Sf6bG86aOf5LmL77yM5Luk5Lq65aS65rCU77yM6Zi05qC455a855eb44CCIA0K44CQ6ZuG5rOo44CRIA0K5a2Z5oCd6YKI5puw77ya6aOf6JO86L+H5aSa5pyJ5q+S77yM5Y+R5b+D55eb77yM5Lul5rCU5ZGz6L6b5rip5pWF5Lmf44CC55Sf6bG86a6T5bGe5ZCI6aOf77yM5YiZ55u454qv5aS65rCU5LmfIA0K44CC6Zi05qC455eb77yM5Lqm5rm/54Ot6Ie055eF6ICz44CCIA0KQEBAIA0K6Iql6I+c5LiN5Y+v5YWx5YWU6IKJ6aOf5LmL77yM5oiQ5oG26YKq55eF44CCIA0K44CQ5rOo44CRIA0K5Yeh54mp5oCn55u45Y+N77yM5LiN5Y+v5ZCM6aOf77yM5ZCM6aOf5YiZ5oiQ5oG26YKq55eF44CCIA0KQEBAIA0K5bCP6JKc5aSa6aOf77yM5Lyk5Lq65Yqb44CCIA0K44CQ5rOo44CRIA0K5bCP6JKc6L6b5rip5bCP5q+S77yM6Iul5aSa6aOf5rCU5pWj77yM5pWF5Lyk5b+D5Yqb44CCIA0KQEBAIA0KDQombHQ755uu5b2VJmd0O+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQNCiZsdDvnr4flkI0mZ3Q76aOf6LqB5byP6LqB5pa5DQoNCuOAgOOAgOOAkOmjn+i6geW8j+i6geaWueOAkQ0K5bGe5oCn77ya44CQ5oyJ44CRIA0K6aOf6LqB5byP6LqB5LmL44CM5byP44CN5a2X77yM5b2T5piv44CM5oiW44CN5a2X77yM5bqU5pS55LmL44CCIA0K44CQ5rOo44CRIA0K6aOf6LqB5oiW6LqB6ICF77yM5Y2z5LuK5LmL6aOf5ZCO77yM5pe25oiW5oG25b+D77yM5qyy5ZCQ5LiN5ZCQ5LmL55eF5Lmf77yM5pWF5Lul6LGJ5rGk5ZCQ5LmL44CCIA0K6LGJ5rWT54Wu5rGB6aWu5LmL44CCIA0KQEBAIA0K4pah5ZC75LiO6Iq56I+c55u45Ly877yM6K+v6aOf5LmL5p2A5Lq677yM6Kej5LmL5pa5IA0K44CQ5rOo44CRIA0K5aSq6Zi05LmL57K+77yM5ZCN5puw4pah5ZC777yM5YWl5Y+j5YiZ5q2744CC6JGb5rSq5LqR77ya4pah5ZC755Sf5aSE77yM5peg5LuW6I2J77yM6IyO5LiK5pyJ5q+b44CCIA0K6I2g6Iuo5YWr5LikIA0K5Y+z5LiA5ZGz77yM5rC05YWt5Y2H77yM54Wu5Y+W5LqM5Y2H77yM5rip5YiG5LqM5pyN44CCIA0KQEBAIA0K6I+c5Lit5pyJ5rC06I6o6I+q77yM5Y+25ZyG6ICM5YWJ77yM5pyJ5q+S77yM6K+v6aOf5Luk5Lq654uC5Lmx77yM54q25aaC5Lit6aOO77yM5oiW5ZCQ6KGA77yM5rK75LmL5pa5IA0K55SY6I2J54Wu5rGB77yM5pyN5LmL5Y2z6Kej44CCIA0KQEBAIA0K5pil56eL5LqM5pe277yM6b6Z5bim57K+5YWl6Iq56I+c5Lit77yM5Lq65YG26aOf5LmL5Li655eF77yM5Y+R5pe25omL6Z2S6IW55ruh77yM55eb5LiN5Y+v5b+N77yM5ZCN6Juf6b6Z55eF77yMIA0K5rK75LmL5pa5IA0K56Gs57OW5LqM44CB5LiJ5pakIA0K5Y+z5LiA5ZGz77yM5pel5Lik5bqm5pyN5LmL77yM5ZCQ5Ye65aaC6Jyl6J2q5LiJ44CB5LqU5p6a77yM5beu44CCIA0K44CQ5pa56Kej44CRIA0K6Iq555Sf6ZmC5rO95LmL5Lit77yM6Juf6b6Z6Jm95Y+Y5YyW6I6r5rWL77yM5YW257K+54SJ6IO95YWl5q2k44CC5aSn5oq15piv6Jyl6Jy06Jm66JuH77yM5pil5aSP5LmL5Lqk77yM6YGX57K+IA0K5LqO5q2k6ICz44CC5LiU6JuH5Zec6Iq577yM5bCk5Li65Y+v6K+B44CC5oyJ44CO5aSW5Y+w56eY6KaB44CP5LqR77ya6Juf6b6Z5a2Q55Sf5Zyo6Iq55LiK77yM6K+v6aOf5YWl6IW577yM5Y+YIA0K5oiQ6b6Z5a2Q77yM6aW044CB57Kz57Gz44CB5p2P5LuB44CB5Lmz6aW854Wu57Kl6aOf5LmL77yM5ZCQ5Ye66Juf5a2Q5aSn6aqM44CC5byg5py655So56Gs57OW5rK75LmL77yM6ICD44CO5pysIA0K6I2J44CP5bm25peg56Gs57OW77yM5b2T5piv57Kz57Gz44CB6aW057OW5peg55aR44CC5LqM54mp5ZGz55SY77yM55SY6IO96Kej5q+S5piv5Lmf44CCIA0KQEBAIA0KDQombHQ755uu5b2VJmd0O+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQNCiZsdDvnr4flkI0mZ3Q76aOf6Ium55Og5Lit5q+S5rK75LmL5pa5DQoNCuOAgOOAgOOAkOmjn+iLpueToOS4reavkuayu+S5i+aWueOAkQ0K5bGe5oCn77ya6buN56mj54Wu5rGB77yM5pWw5pyN5LmL6Kej44CCIA0K44CQ5rOo44CRIA0K44CO6aOO5L+X6YCa44CP5LqR77ya54On56mj5Y+v5Lul5p2A55Og44CC5Y+I5LqR77ya56eN55Oc5LmL5a625LiN54On5ryG77yM54mp5oCn55u455WP5pyJ5aaC5piv5Lmf44CC5Lq66L+H6aOfIA0K6Ium55Og77yM5ZCQ5Yip5LiN5q2i6ICF77yM5Lul6buN56mj5rGB6Kej5LmL77yM5pys6K+45q2k44CCIA0KQEBAIA0K5omB6LGG77yM5a+S54Ot6ICF77yM5LiN5Y+v6aOf5LmL44CCIA0K44CQ5rOo44CRIA0K5omB6LGG5oCn5rue6ICM6KGl77yM5aaC5oKj5a+S54Ot6ICF5b+M5LmL44CCIA0KQEBAIA0K5LmF6aOf5bCP6LGG77yM5Luk5Lq65p6v54el44CCIA0K44CQ5rOo44CRIA0K5bCP6LGG5Y2z6LWk6LGG5Lmf77yM5oCn5Li75Yip5rC077yM5LmF6aOf5Luk6IKM6IKk5p6v54el44CCIA0KQEBAIA0K6aOf5aSn6LGG5bGR77yM5b+M5ZWW54yq6IKJ44CCIA0K44CQ5rOo44CRIA0K5aSn6LGG5Y2z6buE6LGG5Lmf77yM6Iul5ZCM54yq6IKJ6aOf5LmL77yM5YiZ6Zet5rCU77yM5pWF5b+M5LmL77yM5bCP5YS/5bCk5b2T5b+M5LmL44CCIA0KQEBAIA0K5aSn6bqm5LmF6aOf77yM5Luk5Lq65L2c4pah44CCIA0K44CQ6ZuG5rOo44CRIA0K5p2O4pah5puw77ya4pah55al5ZCM44CC55uW6bqm5YWl5b+D77yM5LmF6aOf5YiZ5b+D5rCU55ub6ICM5YaF54Ot44CC44CO5YaF57uP44CP5puw77ya6K+455au55ah55qG5bGe5b+D54Gr44CCIA0K5pWF5L2c4pah44CCIA0KQEBAIA0K55m96buN57Gz5LiN5Y+v5ZCM6aW06Jyc6aOf77yM5Lqm5LiN5Y+v5ZCI6JG16aOf5LmL44CCIA0K44CQ5rOo44CRIA0K6buN57Gz5aSa54Ot77yM5aSa6aOf5b+D54Om44CC6aW06Jyc5ZGz55SY77yM5aSa6aOf5Lit5ruh44CC44CO6aOf55aX44CP5LqR77ya6buN57Gz5ZCM6JG16aOf5oiQ55e855a+44CC54mp5oCnIA0K55u45Y+N5aaC5q2k44CCIA0KQEBAIA0K6I2N5pS26bqm6Z2i5aSa6aOf5LmL77yM5Luk5Lq65Y+R6JC944CCIA0K44CQ5oyJ44CRIA0K5q2k5LmJ5pyq6K+m44CCIA0KQEBAIA0K55uQ5aSa6aOf5Lyk5Lq66IK644CCIA0K44CQ5rOo44CRIA0K55uQ5ZGz5ZK477yM6L+H6aOf5Lyk6IK677yM5Y+R5Ze95ZOu5ZaY44CCIA0KQEBAIA0K6aOf5Ya354mp5Yaw5Lq66b2/44CCIA0K6aOf54Ot54mp5Yu/6aWu5Ya35rC044CCIA0K44CQ5rOo44CRIA0K5a+S54Ot55u45pCP77yM6IS+6IOD5LmD5Lyk44CCIA0KQEBAIA0K6aWu6YWS6aOf55Sf6IuN6ICz77yM5Luk5Lq65b+D55eb44CCIA0K44CQ5rOo44CRIA0K6YWS5oCn57qv6Ziz77yM6IuN6ICz5ZGz6Ium5pyJ5q+S77yM6Ium5YWI5YWl5b+D77yM6aWu6YWS5Lul6KGM5YW25q+S77yM5pWF5b+D55eb44CCIA0KQEBAIA0K5aSP5pyI5aSn6YaJ5rGX5rWB77yM5LiN5b6X5Ya35rC05rSX4pah6Lqr77yM5Y+K5L2/5omH77yM5Y2z5oiQ55eF44CCIA0K44CQ5rOo44CRIA0K5aSP5pyI6aWu6YWS5rGX5rWB77yM5YiZ6IWg55CG5byA77yM6Iul5rW05rC05Y+K5L2/5omH77yM5a+S6aOO55u45pCP77yM5oiW5Y2z5oiQ6buE5rGX77yM5oiW5Y2z5oiQ5ryP6aOO77yM5oiSIA0K5LmL5oWO5LmL77yBIA0KQEBAIA0K6aWu6YWS5aSn6YaJ77yM54G46IW56IOM77yM5Luk5Lq66IKg57uT44CCIA0K44CQ5rOo44CRIA0K54G45a625LqR77ya5q+L54G45aSn6YaJ5Lq644CC5Y2z5q2k5LmJ5Lmf44CCIA0KQEBAIA0K6YaJ5ZCO5Yu/6aWx6aOf77yM5Y+R5a+S54Ot44CCIA0K44CQ5rOo44CRIA0K6YaJ5YiZ6IKd44CB6IOG5LmL5rCU6IKG6KGM77yM5pyo5p2l5L6u5Zyf77yM5pWF5puw77ya5Yu/6aWx6aOf77yM5Y+R5a+S54Ot44CCIA0KQEBAIA0K6aWu6YWS6aOf54yq6IKJ77yM5Y2n56er56i756mj5Lit77yM5YiZ5Y+R6buE44CCIA0K44CQ5rOo44CRIA0K6YWS5oCn5aSa5rm/5aSa54Ot77yM6aWu6YWS6aOf6IKJ77yM5YiZ5rm/54Ot5Lqk6JK45LqO5Lit5a6r77yM5Y2n56er56i756mj5Lit77yM5YiZ5rm/54Ot5Zuw5LqO5aSW77yM5pWF5Y+R6buEIA0K5Lmf44CCIA0KQEBAIA0K6aOf6aW05aSa77yM6aWu6YWS5aSn5b+M44CCIA0K44CQ5oyJ44CRIA0K6LCa5LqR77ya6YWS5a625b+M55SY77yM5q2k5LmJ5pyq6K+m44CCIA0KQEBAIA0K5Yeh6YWS5Y+K5rC077yM54Wn6KeB5Lq65b2x5Yqo6ICF77yM5LiN5Y+v6aWu5LmL44CCIA0K44CQ5rOo44CRIA0K6KeB5q2k5b2x5Yqo6ICF77yM5LmD5oCq5byC5Lmf77yM5YiH5LiN5Y+v6aWu5LmL44CCIA0KQEBAIA0K6YaL5ZCI6YWq6aOf5LmL77yM5Luk5Lq66KGA55iV44CCIA0K44CQ5rOo44CRIA0K6YWq5oCn57KY5rue77yM6YaL5oCn6YW45pS277yM5pWF5Luk5oiQ6KGA55iV44CCIA0KQEBAIA0K6aOf55m957Gz57Kl77yM5Yu/6aOf55Sf6IuN6ICz77yM5oiQ6LWw5rOo44CCIA0K44CQ5rOo44CRIA0K55m957Gz57Kl44CB6IuN6ICz5a2Q5ZCM6aOf77yM5oiQ6LWw5rOo55eF77yM5b+F54S25oCn5ZGz5LiN5ZCI5Lmf44CCIA0KQEBAIA0K6aOf55Sc57Kl5bey77yM6aOf55uQ5Y2z5ZCQ44CCIA0K44CQ5rOo44CRIA0K57Kl55SY55uQ5ZK477yM5YWI6aOf55Sc5bey77yM5aSN6L+H6aOf55uQ5Y2z5ZCQ77yM55CG5b+F54S25Lmf44CCIA0KQEBAIA0K54qA6KeS562L5pCF6aWu6aOf5rKr5Ye677yM5Y+K5rWH5Zyw5Z2f6LW36ICF77yM6aOf5LmL5p2A5Lq644CCIA0K44CQ5rOo44CRIA0K44CO5oqx5py05a2Q44CP5LqR77ya54qA6aOf55m+6I2J5Y+K5LyX5pyo5LmL5qOY44CC5pWF55+l6aWu6aOf5LmL5q+S77yM6Iul5pCF6aWu6aOf5rKr5Ye66ICF77yM5b+F5pyJ5q+S5Lmf77yMIA0K5rWH5Zyw5Z2f6LW36ICF77yM5q2k5oCq5byC5Lmf77yM5pWF6aOf5LmL5p2A5Lq644CCIA0KQEBAIA0KDQombHQ755uu5b2VJmd0O+WNt+S4iVzmnpzlrp7oj5zosLfnpoHlv4zlubbmsrvnrKzkuozljYHkupQNCiZsdDvnr4flkI0mZ3Q76aWu6aOf5Lit5q+S54Om5ruh5rK75LmL5pa5DQoNCuOAgOOAgOOAkOmlrumjn+S4reavkueDpua7oeayu+S5i+aWueOAkQ0K5bGe5oCn77ya6Ium5Y+C5LiJ5LikIOiLpumFkuS4gOWNh+WNiiANCuWPs+S6jOWRs++8jOeFruS4ieayuO+8jOS4ieS4iuS4ieS4i++8jOacjeS5i+WQkOmjn+WHuu+8jOWNs+W3ruOAgiANCuOAkOaWueino+OAkSANCuiLpuWPguWRs+iLpu+8jOiLpumFkuWRs+mFuO+8jOmFuOiLpua2jOazhOiAjOWOu+WFtuavku+8jOeDpua7oeiHqumZpOOAgiANCuWPiOaWuSANCueKgOinkuaxpOS6puS9s+OAgiANCuOAkOazqOOAkSANCuS4reavkueDpua7oe+8jOavkuWcqOiDg+S4re+8jOeKgOinkuino+iDg+S4reavkuOAgiANCkBAQCANCg0KJmx0O+ebruW9lSZndDvljbfkuIlc5p6c5a6e6I+c6LC356aB5b+M5bm25rK756ys5LqM5Y2B5LqUDQombHQ756+H5ZCNJmd0O+i0qumjn+mjn+WkmuS4jea2iOW/g+iFueWdmua7oeeXm+ayu+S5i+aWuQ0KDQrjgIDjgIDjgJDotKrpo5/po5/lpJrkuI3mtojlv4PohbnlnZrmu6Hnl5vmsrvkuYvmlrnjgJENCuWxnuaAp++8muebkOS4gOWNhyDmsLTkuInljYcgDQrlj7PkuozlkbPvvIznha7ku6Tnm5DmtojvvIzliIbkuInmnI3vvIzlvZPlkJDlh7rpo5/vvIzkvr/lt67jgIIgDQrjgJDmlrnop6PjgJEgDQrnm5Dlkrjog73ova/lnZrvvIzlj4jog73mtozms4TvvIzlnZrmu6Hoh6rpmaTjgIIgDQpAQEAgDQrnn77nn7PnlJ/lhaXohbnvvIznoLTkurrlv4Pogp3vvIzkuqbnpoHmsLTjgIIgDQrjgJDms6jjgJEgDQrnn77mgKfphbjmtqnvvIzml6DmlYXnlKjkuYvvvIzkvKTlv4Pogp3vvIznn77lvpfmsLTliJnljJbvvIznianmgKfnm7jnlY/vvIzmlYXkuqbnpoHmsLTjgIIgDQpAQEAgDQrllYbpmYbku6XmsLTmnI3vvIzmnYDkurrjgIIgDQrjgJDms6jjgJEgDQrllYbpmYblpKfmr5LvvIzog73ooYzmsLTogIzlv4zmsLTmnI3vvIznianmgKfnm7jmgbbogIznhLbjgIIgDQpAQEAgDQrokbboi4jlrZDlgoXlpLTnlq7vvIzoja/msJTlhaXohJHmnYDkurrjgIIgDQrjgJDms6jjgJEgDQrokbboi4jlpKflr5LvvIzomb3og73mlbfnlq7mnYDomavvvIznhLboja/msJTlloTog73kuIvooYzvvIzliJnnlq7mr5LkuqblhoXmlLvlhaXohJHnn6PvvIzmlYXmnYDkurrjgIIgDQpAQEAgDQrmsLTpk7blhaXkurrogLPlj4rlha3nlZznrYnnmobmrbvvvIzku6Xph5Hpk7bnnYDogLPovrnvvIzmsLTpk7bliJnlkJDjgIIgDQrjgJDms6jjgJEgDQrmsLTpk7blpKfmr5LvvIzlhaXogLPliJnmsonnu4/lnaDnu5zvvIznmobog73mrbvkurrjgILku6Xph5Hpk7bnnYDogLPpl6jvvIzlvJXkuYvliJnlkJDlh7rvvIzmraTnianmgKfmhJ/lj6zkuYsgDQrnkIbvvIznirnno4Hnn7PkuYvlvJXpkojkuZ/jgIIgDQpAQEAgDQroi6bmpZ3ml6DlrZDogIXvvIzmnYDkurrjgIIgDQrjgJDms6jjgJEgDQroi6bmpZ3mnInpm4zpm4TkuKTnp43vvIzpm4TogIXml6DlrZDvvIzmoLnotaTmnInmr5LvvIzmnI3kuYvkvb/kurrlkJDkuI3og73mraLvvIzmnInoh7PmrbvogIXjgILpm4zogIXmnInlrZDvvIwgDQrmoLnnmb3lvq7mr5LvvIzlj6/lhaXoja/nlKjjgIIgDQpAQEAgDQrlh6Hor7jmr5LlpJrmmK/lgYfmr5LvvIzku6XmipXml6Dnn6Xml7bvvIzlrpznha7ojaDoi6jjgIHnlJjojYnmsYHppa7kuYvvvIzpgJrpmaTor7jmr5Loja/jgIIgDQrjgJDms6jjgJEgDQrlh6Hor7jmr5LlpJrlgJ/ppa7po5/ku6XmipXmr5LvvIzogIzmnI3mr5LkuYvkurrvvIzljp/oh6rkuI3nn6XvvIzoi6Xop4nkuYvvvIzliJnml7bml7bnha7nlJjojYnjgIHojaDoi6jmsaTppa4gDQrkuYvvvIzku6Xkuoznianog73op6PojYnnn7Pnmb7mr5LkuZ/jgIIgDQoNCiZsdDvnm67lvZUmZ3Q75Y235LiJDQombHQ756+H5ZCNJmd0O+iuouato+S7suaZr+WFqOS5pumHkeWMruimgeeVpeazqOato+ivr+WtmOeWkeevhzwvZGl2Pg0KPGgyPuWRqOi+ueWFs+ezuzwvaDI+DQo8cCBzdHlsZT0iZm9udC1zaXplOjEzcHg7Y29sb3I6IzcxNzE3ZjttYXJnaW46MTRweCAwIDRweCI+5pys56+H5qaC5b+177yIMjHvvIk8L3A+DQo8dWwgY2xhc3M9InJlbCI+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDAxLeS4g+eqjS5odG1sIj7kuIPnqo08L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwMDMt5LiN5ZKMLmh0bWwiPuS4jeWSjDwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDAyMS3lj6MuaHRtbCI+5Y+jPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDI0LeWSveWWiS5odG1sIj7lkr3llok8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwMjkt5a+S54OtLmh0bWwiPuWvkueDrTwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDAzMi3lv4MuaHRtbCI+5b+DPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDQ2LeeIqi5odG1sIj7niKo8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwNDct55afLmh0bWwiPueWnzwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDA1My3nl7kuaHRtbCI+55e5PC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDU3Leebri5odG1sIj7nm648L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwNjYt6ICzLmh0bWwiPuiAszwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDA2Ny3ogp0uaHRtbCI+6IKdPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDY4LeiCui5odG1sIj7ogro8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwNjkt6IK+Lmh0bWwiPuiCvjwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDA3MC3og4MuaHRtbCI+6IODPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDcxLeiDhi5odG1sIj7og4Y8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwNzQt6IS+Lmh0bWwiPuiEvjwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDA3Ni3ohaDnkIYuaHRtbCI+6IWg55CGPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnKznr4fmpoLlv7U8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9DUC0wMDkwLemYs+awlC5odG1sIj7pmLPmsJQ8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuacrOevh+amguW/tTwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0NQLTAwOTUt6Zi05rCULmh0bWwiPumYtOawlDwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5pys56+H5qaC5b+1PC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQ1AtMDEwMi3pvb8uaHRtbCI+6b2/PC9hPjwvbGk+DQo8L3VsPg0KPHAgc3R5bGU9ImZvbnQtc2l6ZToxM3B4O2NvbG9yOiM3MTcxN2Y7bWFyZ2luOjE0cHggMCA0cHgiPuadoeebruKGkuiNr+adkO+8iDEw77yJPC9wPg0KPHVsIGNsYXNzPSJyZWwiPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5p2h55uu4oaS6I2v5p2QPC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvSEItMDAyLeeZvemFki5odG1sIj7nmb3phZI8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuadoeebruKGkuiNr+adkDwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0hCLTA4MS3mnY/ku4EuaHRtbCI+5p2P5LuBPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnaHnm67ihpLoja/mnZA8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9IQi0wOTgt54mb6IKJLmh0bWwiPueJm+iCiTwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5p2h55uu4oaS6I2v5p2QPC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvSEItMTAyLeeUmOiNiS5odG1sIj7nlJjojYk8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuadoeebruKGkuiNr+adkDwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0hCLTEyMi3ogonmoYIuaHRtbCI+6IKJ5qGCPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnaHnm67ihpLoja/mnZA8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9IQi0xNTIt6aW057OWLmh0bWwiPumltOezljwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5p2h55uu4oaS6I2v5p2QPC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvSEItMTgyLeeys+exsy5odG1sIj7nsrPnsbM8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuadoeebruKGkuiNr+adkDwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0hCLTIxMy3nioDop5IuaHRtbCI+54qA6KeSPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7mnaHnm67ihpLoja/mnZA8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9IQi0yNDQt5omB6LGGLmh0bWwiPuaJgeixhjwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5p2h55uu4oaS6I2v5p2QPC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvSEItMjYyLeejgeefsy5odG1sIj7no4Hnn7M8L2E+PC9saT4NCjwvdWw+DQo8cCBzdHlsZT0iZm9udC1zaXplOjEzcHg7Y29sb3I6IzcxNzE3ZjttYXJnaW46MTRweCAwIDRweCI+5pa55YmC5Ye66Ieq5Y2356+H77yINu+8iTwvcD4NCjx1bCBjbGFzcz0icmVsIj4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuaWueWJguWHuuiHquWNt+evhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVlaSkowMTcxLemjn+ivuOaenOS4reavkuayu+S5iy5odG1sIj7po5/or7jmnpzkuK3mr5LmsrvkuYs8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuaWueWJguWHuuiHquWNt+evhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVlaSkowMTcyLeayu+mjn+ivuOiPjOS4reavkumXt+S5seassuatuy5odG1sIj7msrvpo5/or7joj4zkuK3mr5Lpl7fkubHmrLLmrbs8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuaWueWJguWHuuiHquWNt+evhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVlaSkowMTczLemjn+i6geW8j+i6gS5odG1sIj7po5/ouoHlvI/ouoE8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuaWueWJguWHuuiHquWNt+evhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVlaSkowMTc0Lemjn+iLpueToOS4reavkuayu+S5iy5odG1sIj7po5/oi6bnk6DkuK3mr5LmsrvkuYs8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuaWueWJguWHuuiHquWNt+evhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVlaSkowMTc1Lemlrumjn+S4reavkueDpua7oeayu+S5iy5odG1sIj7ppa7po5/kuK3mr5Lng6bmu6HmsrvkuYs8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuaWueWJguWHuuiHquWNt+evhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVlaSkowMTc2Lei0qumjn+mjn+WkmuS4jea2iOW/g+iFueWdmua7oeeXm+ayu+S5iy5odG1sIj7otKrpo5/po5/lpJrkuI3mtojlv4PohbnlnZrmu6Hnl5vmsrvkuYs8L2E+PC9saT4NCjwvdWw+DQo8cCBzdHlsZT0iZm9udC1zaXplOjEzcHg7Y29sb3I6IzcxNzE3ZjttYXJnaW46MTRweCAwIDRweCI+5YmN5ZCO56+H77yINO+8iTwvcD4NCjx1bCBjbGFzcz0icmVsIj4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuWJjeWQjuevhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0VOLVlaSkowNDEt56a95YW96bG86Jmr56aB5b+M5bm25rK756ys5LqM5Y2B5ZubLmh0bWwiPuemveWFvemxvOiZq+emgeW/jOW5tuayu+esrOS6jOWNgeWbmzwvYT48L2xpPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5YmN5ZCO56+HPC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvRU4tWVpKSjA0MS3npr3lhb3psbzomavnpoHlv4zlubbmsrvnrKzkuozljYHlm5suaHRtbCI+56a95YW96bG86Jmr56aB5b+M5bm25rK756ys5LqM5Y2B5ZubPC9hPjwvbGk+DQo8bGk+PHNwYW4gY2xhc3M9InJ0Ij7liY3lkI7nr4c8L3NwYW4+PGEgaHJlZj0iLi4vbm9kZS9FTi1ZWkpKMDQzLeiXj+W6nOe7j+e7nOWFiOWQjuesrOS4gC5odG1sIj7ol4/lupznu4/nu5zlhYjlkI7nrKzkuIA8L2E+PC9saT4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuWJjeWQjuevhzwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0VOLVlaSkowNDMt6JeP5bqc57uP57uc5YWI5ZCO56ys5LiALmh0bWwiPuiXj+W6nOe7j+e7nOWFiOWQjuesrOS4gDwvYT48L2xpPg0KPC91bD4NCjxwIHN0eWxlPSJmb250LXNpemU6MTNweDtjb2xvcjojNzE3MTdmO21hcmdpbjoxNHB4IDAgNHB4Ij7mnaHnm67ihpLokZfkvZzvvIgx77yJPC9wPg0KPHVsIGNsYXNzPSJyZWwiPg0KPGxpPjxzcGFuIGNsYXNzPSJydCI+5p2h55uu4oaS6JGX5L2cPC9zcGFuPjxhIGhyZWY9Ii4uL25vZGUvQkstVDQzLeWMu+Wul+mHkemJtC5odG1sIj7ljLvlrpfph5HpibQ8L2E+PC9saT4NCjwvdWw+DQo8cCBzdHlsZT0iZm9udC1zaXplOjEzcHg7Y29sb3I6IzcxNzE3ZjttYXJnaW46MTRweCAwIDRweCI+5p2h55uu4oaS5pa55YmC77yIMe+8iTwvcD4NCjx1bCBjbGFzcz0icmVsIj4NCjxsaT48c3BhbiBjbGFzcz0icnQiPuadoeebruKGkuaWueWJgjwvc3Bhbj48YSBocmVmPSIuLi9ub2RlL0ZNLVFKMDMwMS3nioDop5LmsaQuaHRtbCI+54qA6KeS5rGkPC9hPjwvbGk+DQo8L3VsPg0KPGRpdiBjbGFzcz0ibm90ZSI+5riFwrflkLTosKbnrYnlpYnmlZXnvJbjgIrljLvlrpfph5HpibTjgIvkuLrlrpjkv67kuK3ljLvmlZnnp5HkuabvvIzorqLmraPku7Lmma/lhajkuabogIzliKDooaXlkI3ljLvmlrnorrrvvIzlhbzmlLbmnYLnl4XjgIHlubznp5HjgIHlpJbnp5Hlv4Pms5XopoHor4DjgILmiYDlvZXmnaHmlofjgIHmlrnliYLnu4TmiJDliYLph4/pgJDlrZfnhaflvZXljp/mlofvvJvlj6TmlrnliYLph4/pobvnlLHmiafkuJrljLvluIjovqjor4HmjaLnrpfvvIzkuI3kvZzkuKrkvZPor4rnlpflu7rorq7jgII8L2Rpdj4NCjxmb290ZXI+DQo8cD7mnKzpobXkuLrpnZnmgIHntKLlvJXpobXvvIzkvpvmkJzntKLlvJXmk47kuI7nprvnur/pmIXor7vkvb/nlKjjgILkuqTkupLlvI/lhbPns7vlm77kuI7lhajmlofkuIvpkrvor7forr/pl64gPGEgaHJlZj0iLi4vIj7kuK3ljLvlvIDmlL7nn6Xor4blupPpppbpobU8L2E+44CCPC9wPg0KPHA+5pys56uZ5Y+q5YGa5paH54yu5qOA57Si5LiO5a2m5Lmg77yM5LiN5L2c5Li65Liq5L2T6K+K55aX5L6d5o2u77yb5YW35L2T55So6I2v5LiO54G45rOV6aG755Sx5omn5Lia5Yy75biI6L6o6K+B5pa96KGM44CCPC9wPg0KPC9mb290ZXI+DQo8L2Rpdj48L2JvZHk+PC9odG1sPg==
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>果实菜谷禁忌并治第二十五 - 条目 | 中医开放知识库</title>
+<meta name="description" content="果实菜谷禁忌并治第二十五 —— 条目原文篇目，出自《医宗金鉴》卷三\果实菜谷禁忌并治第二十五（用户提供全本·GBK 逐字，_step60 基准）。逐字原文、上下文关系与前后篇可查。">
+<meta name="keywords" content="中医,条目,果实菜谷禁忌并治第二十五,中医古籍,知识图谱">
+<link rel="canonical" href="https://nianjiang888.github.io/tcm-open-kb/node/EN-YZJJ042-果实菜谷禁忌并治第二十五.html">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "果实菜谷禁忌并治第二十五", "description": "果实菜谷禁忌并治第二十五 —— 条目原文篇目，出自《医宗金鉴》卷三\\果实菜谷禁忌并治第二十五（用户提供全本·GBK 逐字，_step60 基准）。逐字原文、上下文关系与前后篇可查。", "articleSection": "医宗金鉴卷目", "keywords": "中医,古籍,原文,果实菜谷禁忌并治第二十五", "isPartOf": {"@type": "CreativeWork", "name": "中医开放知识库", "url": "https://nianjiang888.github.io/tcm-open-kb/"}}</script>
+<style>
+body{margin:0;font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;background:#f6f5f1;color:#191921;line-height:1.75}
+.wrap{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+header{border-bottom:1px solid #dedcd6;padding-bottom:16px;margin-bottom:22px}
+.kicker{font-size:13px;color:#71717f;margin:0 0 4px}
+h1{font-size:26px;margin:0 0 6px;font-weight:600}
+.meta{font-size:13px;color:#71717f}
+h2{font-size:16px;margin:26px 0 10px;font-weight:600;border-left:3px solid #2f855a;padding-left:8px}
+dl{display:grid;grid-template-columns:104px 1fr;gap:6px 14px;margin:0;font-size:14px}
+dt{color:#71717f}
+dd{margin:0;word-break:break-word}
+.rel{margin:0;padding:0;list-style:none}
+.rel li{padding:5px 0;border-bottom:1px dashed #e3e1db;font-size:14px}
+.rel .rt{color:#71717f;display:inline-block;min-width:112px}
+.rel a{color:#2f855a;text-decoration:none}
+.rel a:hover{text-decoration:underline}
+.body{font-size:15px;white-space:pre-wrap;word-break:break-word;background:#fff;border:1px solid #e3e1db;border-radius:10px;padding:18px 20px}
+.note{font-size:13px;color:#71717f;background:#fff8e6;border-left:3px solid #b7791f;padding:10px 14px;border-radius:0 8px 8px 0;margin:18px 0}
+footer{margin-top:34px;padding-top:16px;border-top:1px solid #dedcd6;font-size:13px;color:#71717f}
+a{color:#2f855a}
+</style>
+</head><body><div class="wrap">
+<header>
+<p class="kicker">条目 · 中医开放知识库</p>
+<h1>果实菜谷禁忌并治第二十五</h1>
+<p class="meta">节点 ID EN-YZJJ042 ｜ 数据许可 CC BY-NC-SA 4.0 ｜ 逐字原文不做诊疗依据</p>
+</header>
+<h2>基本信息</h2><dl>
+<dt>source</dt><dd>《医宗金鉴》卷三\果实菜谷禁忌并治第二十五（用户提供全本·GBK 逐字，_step60 基准）</dd>
+<dt>category</dt><dd>医宗金鉴·卷三\果实菜谷禁忌并治第二十五</dd>
+<dt>entry_type</dt><dd>医宗金鉴卷目</dd>
+<dt>layer</dt><dd>经典</dd>
+</dl>
+<h2>逐字原文</h2>
+<div class="body">【食诸果中毒治之方】
+属性：猪骨（煆黑） 
+右一味，为末，水服方寸匕。亦治马肝及漏脯等毒。 
+【方解】 
+以猪骨治果子毒，物性相制使然。治马肝毒者，以猪畜属水，马畜属火，此水□火之 
+义也。治漏脯毒者，亦骨肉相感之义耳。 
+@@@ 
+木耳赤色及仰生者勿食。菌仰卷者及赤色者，不可食。 
+【注】 
+木耳诸菌，皆覆卷而生，若仰卷而生，形色皆异，必有毒也，故不可食。 
+@@@ 
+
+&lt;目录&gt;卷三\果实菜谷禁忌并治第二十五
+&lt;篇名&gt;治食诸菌中毒闷乱欲死方
+
+　　【治食诸菌中毒闷乱欲死方】
+属性：人粪汁饮一升；土浆饮一二升；大豆浓煮汁饮；服诸吐、利药；并解。 
+【集解】 
+李□曰：闷乱欲死，毒在胃也，服吐、利药并解，使毒气上下分消也。 
+@@@ 
+食枫树菌而笑不止，治之以前方。 
+【集解】 
+李□曰：心主笑，笑不止，是毒气入心也。以前方治之则解耳。 
+@@@ 
+误食野芋烦乱欲死，治之以前方。 
+【集解】 
+李□曰：烦出于肺，烦乱欲死，故知毒气入肺也，亦用前方。 
+@@@ 
+蜀椒闭口者有毒，误食之戟人咽喉，气病欲绝，或吐下白沫，身体痹冷，急治之方 
+
+&lt;目录&gt;卷三\果实菜谷禁忌并治第二十五
+&lt;篇名&gt;肉桂煎汁饮之
+
+　　【肉桂煎汁饮之】
+属性：；多饮凉水一、二升；或食蒜；或浓煮豉饮之；并解。 
+【方解】 
+蜀椒味辛辣，性热有毒，闭口者其毒更胜。如桂与蒜，皆大辛大热之物，通血脉辟邪 
+秽，以热治热，是从治之法也。冷水清凉解热，地浆得土气，以万物本乎土，亦莫不 
+复归于土，见土则毒已化矣。饮豉汁者，吐以去其毒也。 
+@@@ 
+正月勿食□，令人面生游风。 
+【注】 
+□味辛散，通阳气而走头面，食生□过于发散，故面生游风。 
+@@@ 
+二月勿食蓼，伤人肾。 
+【注】 
+蓼味辛散，辛能走肾，二月卯木主令，肾主闭藏，若食之则伤肾，故曰：勿食。 
+@@@ 
+三月勿食小蒜，伤人志性。 
+【注】 
+蒜辛热有毒，夺气伤神，三月阳气盛，故勿食。 
+@@@ 
+四月、八月勿食胡荽，伤人神。 
+【注】 
+胡荽辛温开窍，四月阳气盛，八月阴气敛，若食此辛散之味，必伤神也。 
+@@@ 
+五月勿食韭，令人乏气力。 
+【注】 
+韭春食则香，夏食则臭，是月食之则乏气力。 
+@@@ 
+五月五日，勿食切生菜，发百病。 
+【注】 
+五月五日，天中节，是日纯阳，人当养阳以顺时，若食生菜，是伐天和，故百病发焉 
+。 
+@@@ 
+六月、七月勿食茱萸，伤神气。 
+【注】 
+茱萸辛热走气，六月阳气盛张，七月阴微将敛，若食此辛热之味，有伤神气也。 
+@@@ 
+八月、九月勿食姜，伤人神。 
+【注】 
+姜性热，味辛辣，八、九两月，秋主收敛，过于辛散，故伤人之神。朱子晦庵云：秋 
+食姜，夭人天年，谓其辛走气泻肺也。 
+@@@ 
+十月勿食椒，损人心，伤人脉。 
+【注】 
+椒性热，味辛辣，十月阳气尽敛，若食此辛热之味，必损心伤脉。 
+@@@ 
+十月勿食被霜生菜，令人面无光，目涩，心痛，腰疼，或发心疟，疟发时，手足十指 
+爪皆青困萎。 
+【注】 
+『道藏』云：六阴之月，万物至此，归根复命，以待来复，不可食寒冷，生菜性冷， 
+经霜则寒，若食此，是伐天和，故有此等证。 
+@@@ 
+十一月、十二月勿食薤，令人多涕唾。 
+【注】 
+薤味辛散走肺气，食之令人多涕唾。 
+@@@ 
+四季勿食生葵，令人饮食不化，发百病，非但食中，药中皆不可用，深宜慎之。 
+【注】 
+脾旺寄于四时之季月，生葵滑利伤脾，若食之则饮食不化，而发百病。 
+@@@ 
+□韭初生芽者，食之伤人心气。 
+【注】 
+初生芽者，含抑郁而未透发，故食伤心气。 
+@@@ 
+饮白酒，食生韭令人病增。 
+【注】 
+酒多湿，韭性热，湿热相合，令人病增。 
+@@@ 
+生□不可共蜜食之杀人，独颗蒜弥甚。 
+【注】 
+□蒜皆不可共蜜食，若共食令人利下。 
+@@@ 
+枣合生□食之，令人病。 
+【按】 
+此义未详。 
+@@@ 
+食糖蜜后，四日内食生□韭，令人心痛。 
+【注】 
+蜜与□及韭、蒜皆相反，虽食蜜后四日内，犹忌之，若犯令人心痛。 
+@@@ 
+生□和雄鸡白犬肉食之，令人七窍经年流血。 
+【集注】 
+李□曰：此皆生风发火之物，若合食则血气更淖溢不和，故七窍流血。 
+@@@ 
+夜食诸姜、蒜、□等，伤人心。 
+【注】 
+此皆辛热辣物，夜属阴气，主收敛，不宜食而食之，则扰阳气，故曰：伤人心。 
+@@@ 
+芜菁根多食，令人气胀。 
+【注】 
+此言不可过食，若过食则动气而胀也。 
+@@@ 
+薤不共牛肉作羹，食之成瘕病，韭亦然。 
+【注】 
+薤、韭同牛肉食，皆难□化，积而不消，则成症瘕。 
+@@@ 
+蓴多食动痔病。 
+【注】 
+蓴性滑有毒，滑而易下，故发痔病。 
+@@@ 
+野苣不可同蜜食之，作内痔。 
+【注】 
+野苣味苦性寒，若同蜜食，必成内痔。 
+@@@ 
+白苣不可共酪同食，作□虫。 
+【注】 
+白苣味苦性寒，乳酪味甘性热，一寒一热而成湿，湿成则生虫，故曰：不可食。 
+@@@ 
+黄瓜食之发热病。 
+【注】 
+黄瓜多湿有毒。程林曰：动寒热虚热，天行热病及病后，皆不可食。 
+@@@ 
+葵心不可食，伤人，叶尤冷，黄背赤背赤茎者，勿食之。 
+【注】 
+葵心有毒，背叶反常亦有毒，不可食。 
+@@@ 
+胡荽久食之令多忘。 
+【注】 
+胡荽辛温开窍，久食耗心血，故令人多忘。 
+@@@ 
+病人不可食胡荽及黄花菜。 
+【注】 
+胡荽耗气，黄花菜破气耗血，皆病人忌食。 
+@@@ 
+芋不可多食，动病。 
+【注】 
+芋滞有毒，多食则脾困而胀生，故戒多食。 
+@@@ 
+妊娠食姜，令子余指。 
+【注】 
+余指，手多一指也。姜形类指，物性相感如此。 
+@@@ 
+蓼多食，发心病。蓼和生鱼食之，令人夺气，阴核疼痛。 
+【集注】 
+孙思邈曰：食蓼过多有毒，发心痛，以气味辛温故也。生鱼鮓属合食，则相犯夺气也 
+。阴核痛，亦湿热致病耳。 
+@@@ 
+芥菜不可共兔肉食之，成恶邪病。 
+【注】 
+凡物性相反，不可同食，同食则成恶邪病。 
+@@@ 
+小蒜多食，伤人力。 
+【注】 
+小蒜辛温小毒，若多食气散，故伤心力。 
+@@@ 
+
+&lt;目录&gt;卷三\果实菜谷禁忌并治第二十五
+&lt;篇名&gt;食躁式躁方
+
+　　【食躁式躁方】
+属性：【按】 
+食躁式躁之「式」字，当是「或」字，应改之。 
+【注】 
+食躁或躁者，即今之食后，时或恶心，欲吐不吐之病也，故以豉汤吐之。 
+豉浓煮汁饮之。 
+@@@ 
+□吻与芹菜相似，误食之杀人，解之方 
+【注】 
+太阴之精，名曰□吻，入口则死。葛洪云：□吻生处，无他草，茎上有毛。 
+荠苨八两 
+右一味，水六升，煮取二升，温分二服。 
+@@@ 
+菜中有水莨菪，叶圆而光，有毒，误食令人狂乱，状如中风，或吐血，治之方 
+甘草煮汁，服之即解。 
+@@@ 
+春秋二时，龙带精入芹菜中，人偶食之为病，发时手青腹满，痛不可忍，名蛟龙病， 
+治之方 
+硬糖二、三斤 
+右一味，日两度服之，吐出如蜥蝪三、五枚，差。 
+【方解】 
+芹生陂泽之中，蛟龙虽变化莫测，其精焉能入此。大抵是蜥蜴虺蛇，春夏之交，遗精 
+于此耳。且蛇嗜芹，尤为可证。按『外台秘要』云：蛟龙子生在芹上，误食入腹，变 
+成龙子，饴、粳米、杏仁、乳饼煮粥食之，吐出蛟子大验。张机用硬糖治之，考『本 
+草』并无硬糖，当是粳米、饴糖无疑。二物味甘，甘能解毒是也。 
+@@@ 
+
+&lt;目录&gt;卷三\果实菜谷禁忌并治第二十五
+&lt;篇名&gt;食苦瓠中毒治之方
+
+　　【食苦瓠中毒治之方】
+属性：黍穣煮汁，数服之解。 
+【注】 
+『风俗通』云：烧穣可以杀瓠。又云：种瓜之家不烧漆，物性相畏有如是也。人过食 
+苦瓠，吐利不止者，以黍穣汁解之，本诸此。 
+@@@ 
+扁豆，寒热者，不可食之。 
+【注】 
+扁豆性滞而补，如患寒热者忌之。 
+@@@ 
+久食小豆，令人枯燥。 
+【注】 
+小豆即赤豆也，性主利水，久食令肌肤枯燥。 
+@@@ 
+食大豆屑，忌啖猪肉。 
+【注】 
+大豆即黄豆也，若同猪肉食之，则闭气，故忌之，小儿尤当忌之。 
+@@@ 
+大麦久食，令人作□。 
+【集注】 
+李□曰：□疥同。盖麦入心，久食则心气盛而内热。『内经』曰：诸疮疡皆属心火。 
+故作□。 
+@@@ 
+白黍米不可同饴蜜食，亦不可合葵食之。 
+【注】 
+黍米多热，多食心烦。饴蜜味甘，多食中满。『食疗』云：黍米同葵食成痼疾。物性 
+相反如此。 
+@@@ 
+荍收麦面多食之，令人发落。 
+【按】 
+此义未详。 
+@@@ 
+盐多食伤人肺。 
+【注】 
+盐味咸，过食伤肺，发嗽哮喘。 
+@@@ 
+食冷物冰人齿。 
+食热物勿饮冷水。 
+【注】 
+寒热相搏，脾胃乃伤。 
+@@@ 
+饮酒食生苍耳，令人心痛。 
+【注】 
+酒性纯阳，苍耳味苦有毒，苦先入心，饮酒以行其毒，故心痛。 
+@@@ 
+夏月大醉汗流，不得冷水洗□身，及使扇，即成病。 
+【注】 
+夏月饮酒汗流，则腠理开，若浴水及使扇，寒风相搏，或即成黄汗，或即成漏风，戒 
+之慎之！ 
+@@@ 
+饮酒大醉，灸腹背，令人肠结。 
+【注】 
+灸家云：毋灸大醉人。即此义也。 
+@@@ 
+醉后勿饱食，发寒热。 
+【注】 
+醉则肝、胆之气肆行，木来侮土，故曰：勿饱食，发寒热。 
+@@@ 
+饮酒食猪肉，卧秫稻穣中，则发黄。 
+【注】 
+酒性多湿多热，饮酒食肉，则湿热交蒸于中宫，卧秫稻穣中，则湿热困于外，故发黄 
+也。 
+@@@ 
+食饴多，饮酒大忌。 
+【按】 
+谚云：酒家忌甘，此义未详。 
+@@@ 
+凡酒及水，照见人影动者，不可饮之。 
+【注】 
+见此影动者，乃怪异也，切不可饮之。 
+@@@ 
+醋合酪食之，令人血瘕。 
+【注】 
+酪性粘滞，醋性酸收，故令成血瘕。 
+@@@ 
+食白米粥，勿食生苍耳，成走注。 
+【注】 
+白米粥、苍耳子同食，成走注病，必然性味不合也。 
+@@@ 
+食甜粥已，食盐即吐。 
+【注】 
+粥甘盐咸，先食甜已，复过食盐即吐，理必然也。 
+@@@ 
+犀角筋搅饮食沫出，及浇地坟起者，食之杀人。 
+【注】 
+『抱朴子』云：犀食百草及众木之棘。故知饮食之毒，若搅饮食沫出者，必有毒也， 
+浇地坟起者，此怪异也，故食之杀人。 
+@@@ 
+
+&lt;目录&gt;卷三\果实菜谷禁忌并治第二十五
+&lt;篇名&gt;饮食中毒烦满治之方
+
+　　【饮食中毒烦满治之方】
+属性：苦参三两 苦酒一升半 
+右二味，煮三沸，三上三下，服之吐食出，即差。 
+【方解】 
+苦参味苦，苦酒味酸，酸苦涌泄而去其毒，烦满自除。 
+又方 
+犀角汤亦佳。 
+【注】 
+中毒烦满，毒在胃中，犀角解胃中毒。 
+@@@ 
+
+&lt;目录&gt;卷三\果实菜谷禁忌并治第二十五
+&lt;篇名&gt;贪食食多不消心腹坚满痛治之方
+
+　　【贪食食多不消心腹坚满痛治之方】
+属性：盐一升 水三升 
+右二味，煮令盐消，分三服，当吐出食，便差。 
+【方解】 
+盐咸能软坚，又能涌泄，坚满自除。 
+@@@ 
+矾石生入腹，破人心肝，亦禁水。 
+【注】 
+矾性酸涩，无故用之，伤心肝，矾得水则化，物性相畏，故亦禁水。 
+@@@ 
+商陆以水服，杀人。 
+【注】 
+商陆大毒，能行水而忌水服，物性相恶而然。 
+@@@ 
+葶苈子傅头疮，药气入脑杀人。 
+【注】 
+葶苈大寒，虽能敷疮杀虫，然药气善能下行，则疮毒亦内攻入脑矣，故杀人。 
+@@@ 
+水银入人耳及六畜等皆死，以金银着耳边，水银则吐。 
+【注】 
+水银大毒，入耳则沉经坠络，皆能死人。以金银着耳门，引之则吐出，此物性感召之 
+理，犹磁石之引针也。 
+@@@ 
+苦楝无子者，杀人。 
+【注】 
+苦楝有雌雄两种，雄者无子，根赤有毒，服之使人吐不能止，有至死者。雌者有子， 
+根白微毒，可入药用。 
+@@@ 
+凡诸毒多是假毒，以投无知时，宜煮荠苨、甘草汁饮之，通除诸毒药。 
+【注】 
+凡诸毒多借饮食以投毒，而服毒之人，原自不知，若觉之，则时时煮甘草、荠苨汤饮 
+之，以二物能解草石百毒也。 
+
+&lt;目录&gt;卷三
+&lt;篇名&gt;订正仲景全书金匮要略注正误存疑篇</div>
+<h2>周边关系</h2>
+<p style="font-size:13px;color:#71717f;margin:14px 0 4px">本篇概念（21）</p>
+<ul class="rel">
+<li><span class="rt">本篇概念</span><a href="../node/CP-0001-七窍.html">七窍</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0003-不和.html">不和</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0021-口.html">口</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0024-咽喉.html">咽喉</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0029-寒热.html">寒热</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0032-心.html">心</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0046-爪.html">爪</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0047-疟.html">疟</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0053-痹.html">痹</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0057-目.html">目</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0066-耳.html">耳</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0067-肝.html">肝</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0068-肺.html">肺</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0069-肾.html">肾</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0070-胃.html">胃</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0071-胆.html">胆</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0074-脾.html">脾</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0076-腠理.html">腠理</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0090-阳气.html">阳气</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0095-阴气.html">阴气</a></li>
+<li><span class="rt">本篇概念</span><a href="../node/CP-0102-齿.html">齿</a></li>
+</ul>
+<p style="font-size:13px;color:#71717f;margin:14px 0 4px">条目→药材（10）</p>
+<ul class="rel">
+<li><span class="rt">条目→药材</span><a href="../node/HB-002-白酒.html">白酒</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-081-杏仁.html">杏仁</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-098-牛肉.html">牛肉</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-102-甘草.html">甘草</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-122-肉桂.html">肉桂</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-152-饴糖.html">饴糖</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-182-粳米.html">粳米</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-213-犀角.html">犀角</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-244-扁豆.html">扁豆</a></li>
+<li><span class="rt">条目→药材</span><a href="../node/HB-262-磁石.html">磁石</a></li>
+</ul>
+<p style="font-size:13px;color:#71717f;margin:14px 0 4px">方剂出自卷篇（6）</p>
+<ul class="rel">
+<li><span class="rt">方剂出自卷篇</span><a href="../node/FM-YZJJ0171-食诸果中毒治之.html">食诸果中毒治之</a></li>
+<li><span class="rt">方剂出自卷篇</span><a href="../node/FM-YZJJ0172-治食诸菌中毒闷乱欲死.html">治食诸菌中毒闷乱欲死</a></li>
+<li><span class="rt">方剂出自卷篇</span><a href="../node/FM-YZJJ0173-食躁式躁.html">食躁式躁</a></li>
+<li><span class="rt">方剂出自卷篇</span><a href="../node/FM-YZJJ0174-食苦瓠中毒治之.html">食苦瓠中毒治之</a></li>
+<li><span class="rt">方剂出自卷篇</span><a href="../node/FM-YZJJ0175-饮食中毒烦满治之.html">饮食中毒烦满治之</a></li>
+<li><span class="rt">方剂出自卷篇</span><a href="../node/FM-YZJJ0176-贪食食多不消心腹坚满痛治之.html">贪食食多不消心腹坚满痛治之</a></li>
+</ul>
+<p style="font-size:13px;color:#71717f;margin:14px 0 4px">前后篇（4）</p>
+<ul class="rel">
+<li><span class="rt">前后篇</span><a href="../node/EN-YZJJ041-禽兽鱼虫禁忌并治第二十四.html">禽兽鱼虫禁忌并治第二十四</a></li>
+<li><span class="rt">前后篇</span><a href="../node/EN-YZJJ041-禽兽鱼虫禁忌并治第二十四.html">禽兽鱼虫禁忌并治第二十四</a></li>
+<li><span class="rt">前后篇</span><a href="../node/EN-YZJJ043-藏府经络先后第一.html">藏府经络先后第一</a></li>
+<li><span class="rt">前后篇</span><a href="../node/EN-YZJJ043-藏府经络先后第一.html">藏府经络先后第一</a></li>
+</ul>
+<p style="font-size:13px;color:#71717f;margin:14px 0 4px">条目→著作（1）</p>
+<ul class="rel">
+<li><span class="rt">条目→著作</span><a href="../node/BK-T43-医宗金鉴.html">医宗金鉴</a></li>
+</ul>
+<p style="font-size:13px;color:#71717f;margin:14px 0 4px">条目→方剂（1）</p>
+<ul class="rel">
+<li><span class="rt">条目→方剂</span><a href="../node/FM-QJ0301-犀角汤.html">犀角汤</a></li>
+</ul>
+<div class="note">清·吴谦等奉敕编《医宗金鉴》为官修中医教科书，订正仲景全书而删补名医方论，兼收杂病、幼科、外科心法要诀。所录条文、方剂组成剂量逐字照录原文；古方剂量须由执业医师辨证换算，不作个体诊疗建议。</div>
+<footer>
+<p>本页为静态索引页，供搜索引擎与离线阅读使用。交互式关系图与全文下钻请访问 <a href="../">中医开放知识库首页</a>。</p>
+<p>本站只做文献检索与学习，不作为个体诊疗依据；具体用药与灸法须由执业医师辨证施行。</p>
+</footer>
+</div></body></html>

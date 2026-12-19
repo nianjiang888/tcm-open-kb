@@ -1,1 +1,28 @@
-IyDmnoTlu7rkuK3pl7TkuqfnianvvIjmr4/mrKHph43lu7rpg73kvJrnlJ/miJDvvIzkuI3lhaXku5PvvIkKL+S4reWMu+W8gOaUvuefpeivhuW6ky3lhbPns7vnvZHnu5wuaHRtbAoKIyDmnKzlnLDmnI3liqEgLyDosIPor5Xml6Xlv5cKKi5sb2cKXyouc2hhCl9kYmcqLmpzCl9kaWFnKi5qcwpzaG90XyouanMKCiMg5aSH5Lu95LiO5Li05pe2CiouYmFrCiouYmFrKgoqfgoKIyDns7vnu5/mlofku7YKLkRTX1N0b3JlClRodW1icy5kYgpfX3B5Y2FjaGVfXy8KKi5weWMKCiMg56ysNznmraXvvJrnu5/orqHlsYIKIyAuc3RhdHNfZW5kcG9pbnQg5piv5pys5py65aGrIENsb3VkZmxhcmUgV29ya2VyIFVSTCDnlKjnmoTkuIDooYznuq/mlofmnKzvvIzkuI3lhaXku5PvvIjpgb/lhY3miorlhoXnvZEv6YOo572y57uG6IqC5pq06Zyy77yJCi8uc3RhdHNfZW5kcG9pbnQKIyBkYXRhL3N0YXRzL3BlbmRpbmcvIOaYr+S6i+S7tuaaguWtmO+8jOeUsSBzZXJ2ZXJsZXNzIOWFpeWPo+WGmeOAgUFjdGlvbiDor7vvvJvlj6rnlZkgLmdpdGtlZXAg5Y2g5L2NCi9kYXRhL3N0YXRzL3BlbmRpbmcvKi5qc29uCiFkYXRhL3N0YXRzL3BlbmRpbmcvLmdpdGtlZXAKIyBkYXRhL3N0YXRzL2FnZy8g5pivIEFjdGlvbiDmsYfmgLvnmoTmtL7nlJ/lsYLvvIzlv4XpobvlhaXku5PvvIhQYWdlcyDnm7TmjqXpnZnmgIHlhazlvIDnu5nliY3nq6/or7vvvIkK
+# 构建中间产物（每次重建都会生成，不入仓）
+/中医开放知识库-关系网络.html
+
+# 本地服务 / 调试日志
+*.log
+_*.sha
+_dbg*.js
+_diag*.js
+shot_*.js
+
+# 备份与临时
+*.bak
+*.bak*
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# 第79步：统计层
+# .stats_endpoint 是本机填 Cloudflare Worker URL 用的一行纯文本，不入仓（避免把内网/部署细节暴露）
+/.stats_endpoint
+# data/stats/pending/ 是事件暂存，由 serverless 入口写、Action 读；只留 .gitkeep 占位
+/data/stats/pending/*.json
+!data/stats/pending/.gitkeep
+# data/stats/agg/ 是 Action 汇总的派生层，必须入仓（Pages 直接静态公开给前端读）

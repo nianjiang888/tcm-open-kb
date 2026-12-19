@@ -1,1 +1,11 @@
-IyDnrKw3Oeatpe+8mkNsb3VkZmxhcmUgV29ya2VyIOmDqOe9sumFjee9ru+8iOe7n+iuoeS6i+S7tuWFpeWPo++8iQojIOmDqOe9su+8muWcqOacrOebruW9lei3kQojICAgbnBtIGkgLWcgd3JhbmdsZXIgJiYgd3JhbmdsZXIgbG9naW4KIyAgIHdyYW5nbGVyIHNlY3JldCBwdXQgUkVQTyAgICAgICAgICAgICMg5aGrIG5pYW5qaWFuZzg4OC90Y20tb3Blbi1rYgojICAgd3JhbmdsZXIgc2VjcmV0IHB1dCBHSF9UT0tFTiAgICAgICAgIyDloavmnIkgcmVwbyDlhpnmnYPpmZDnmoQgUEFUCiMgICB3cmFuZ2xlciBkZXBsb3kKIyDlvpfliLAgaHR0cHM6Ly90Y20tc3RhdHMuPOWtkOWfnz4ud29ya2Vycy5kZXbvvIzmioogVVJMIOWhq+i/mwojIGJ1aWxkZXIvX2J1aWxkX3RjbV9uZXR3b3JrLnB5IOmHjCBTVEFUU19FTkRQT0lOVCDluLjph4/lkI7ph43lu7rjgIIKbmFtZSA9ICJ0Y20tc3RhdHMiCm1haW4gPSAiaW5kZXguanMiCmNvbXBhdGliaWxpdHlfZGF0ZSA9ICIyMDI1LTA2LTAxIgo=
+# 第79步：Cloudflare Worker 部署配置（统计事件入口）
+# 部署：在本目录跑
+#   npm i -g wrangler && wrangler login
+#   wrangler secret put REPO            # 填 nianjiang888/tcm-open-kb
+#   wrangler secret put GH_TOKEN        # 填有 repo 写权限的 PAT
+#   wrangler deploy
+# 得到 https://tcm-stats.<子域>.workers.dev，把 URL 填进
+# builder/_build_tcm_network.py 里 STATS_ENDPOINT 常量后重建。
+name = "tcm-stats"
+main = "index.js"
+compatibility_date = "2025-06-01"

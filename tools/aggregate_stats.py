@@ -1,1 +1,106 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwojIC0qLSBjb2Rpbmc6IHV0Zi04IC0qLQoiIiLnrKw3Oeatpe+8mue7n+iuoeaxh+aAu+OAggoK5oqKIHN0YXRzL3BlbmRpbmcvIOS4i+eahOS6i+S7tiBKU09O77yI5YmN56uvIGZpcmVTdGF0IOiQveS4i+adpeeahO+8ieaMiSDlpKkgLyDnsbvlnosgLyBib29rSWQK5rGH5oC75oiQIHN0YXRzL2FnZy88ZGF5Pi5qc29uIOS4jiBzdGF0cy9hZ2cvZG93bmxvYWRzLmpzb27vvIzkvpvliY3nq6/jgIznu5/orqHpnaLmnb/jgI3nm7TmjqXor7vjgIIKCuiuvuiuoeWOn+WIme+8mgotIOe6r+agh+WHhuW6k++8jOaXoOesrOS4ieaWueS+nei1lu+8iEdpdEh1YiBBY3Rpb25zIHVidW50dS1sYXRlc3Qg55u05o6l6LeR77yJ44CCCi0g5LqL5Lu25paH5Lu25piv5YmN56uvIGZpcmUtYW5kLWZvcmdldCDlhpnov5vmnaXnmoTvvIzmoLzlvI8ge3R5cGUsIHRzLCBkYXksIHBheWxvYWQ6e2Jvb2tJZD99feOAggotIHBlbmRpbmcvIOmHjOeahOaWh+S7tuWkhOeQhuWujOWQjuS/neeVme+8iOS4jeWIoO+8jOeVmeS9nOWuoeiuoe+8ie+8jGFnZy8g5piv5bmC562J6YeN566X55qE5rS+55Sf5bGC44CCCi0g6ZqQ56eB77ya5Y+q6K6w5b2V5qyh5pWw77yM5LiN6K6w5b2V5Lu75L2V55So5oi36Lqr5Lu977yb5LqL5Lu26YeM5Lmf5LiN5bimIElQIC8gY29va2ll44CCCiIiIgppbXBvcnQganNvbiwgb3MsIGdsb2IsIHJlLCBhcmdwYXJzZSwgZGF0ZXRpbWUKClJPT1QgPSBvcy5wYXRoLmFic3BhdGgob3MucGF0aC5qb2luKG9zLnBhdGguZGlybmFtZShfX2ZpbGVfXyksICcuLicpKQpQRU5ESU5HX0RJUiA9IG9zLnBhdGguam9pbihST09ULCAnZGF0YScsICdzdGF0cycsICdwZW5kaW5nJykKQUdHX0RJUiA9IG9zLnBhdGguam9pbihST09ULCAnZGF0YScsICdzdGF0cycsICdhZ2cnKQoKCmRlZiBsb2FkX2V2ZW50cygpOgogICAgIiIi6K+7IHBlbmRpbmcvIOS4i+aJgOaciSAuanNvbu+8jOi/lOWbnuS6i+S7tuWIl+ihqO+8iOWdj+aWh+S7tui3s+i/h++8ieOAgiIiIgogICAgZXZ0cyA9IFtdCiAgICBpZiBub3Qgb3MucGF0aC5pc2RpcihQRU5ESU5HX0RJUik6CiAgICAgICAgcmV0dXJuIGV2dHMKICAgIGZvciBmbiBpbiBnbG9iLmdsb2Iob3MucGF0aC5qb2luKFBFTkRJTkdfRElSLCAnKi5qc29uJykpOgogICAgICAgIHRyeToKICAgICAgICAgICAgd2l0aCBvcGVuKGZuLCAncicsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAgICAgICAgICB0eHQgPSBmLnJlYWQoKS5zdHJpcCgpCiAgICAgICAgICAgIGlmIG5vdCB0eHQ6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAjIOWFgeiuuOS4gOS4quaWh+S7tumHjOaYr+WNleWvueixoeaIliBKU09OIOaVsOe7hAogICAgICAgICAgICBvYmogPSBqc29uLmxvYWRzKHR4dCkKICAgICAgICAgICAgaWYgaXNpbnN0YW5jZShvYmosIGxpc3QpOgogICAgICAgICAgICAgICAgZXZ0cy5leHRlbmQob2JqKQogICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgZXZ0cy5hcHBlbmQob2JqKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb24gYXMgZToKICAgICAgICAgICAgcHJpbnQoJyAgW+i3s+i/h+Wdj+aWh+S7tl0gJXM6ICVzJyAlIChvcy5wYXRoLmJhc2VuYW1lKGZuKSwgZSkpCiAgICByZXR1cm4gZXZ0cwoKCmRlZiBkYXlfb2YodHMsIGZhbGxiYWNrX2RheSk6CiAgICAiIiLkuovku7bph4wgZGF5IOWtl+auteS8mOWFiO+8jOWFtuasoeS7jiB0cyBJU08g6Kej5p6Q77yM5pyA5ZCOIGZhbGxiYWNr44CCIiIiCiAgICBpZiB0cyBhbmQgcmUubWF0Y2gocideXGR7NH0tXGR7Mn0tXGR7Mn0kJywgc3RyKHRzKSk6CiAgICAgICAgcmV0dXJuIHRzWzoxMF0KICAgIGlmIGZhbGxiYWNrX2RheSBhbmQgcmUubWF0Y2gocideXGR7NH0tXGR7Mn0tXGR7Mn0kJywgc3RyKGZhbGxiYWNrX2RheSkpOgogICAgICAgIHJldHVybiBmYWxsYmFja19kYXkKICAgIHJldHVybiBOb25lCgoKZGVmIGFnZ3JlZ2F0ZShsb29rYmFja19kYXlzKToKICAgIGV2ZW50cyA9IGxvYWRfZXZlbnRzKCkKICAgIHByaW50KCdwZW5kaW5nIOS6i+S7tuaAu+aVsDogJWQnICUgbGVuKGV2ZW50cykpCgogICAgIyDlhajph4/kuIvovb3orqHmlbDvvIhib29rSWQgLT4g5qyh5pWw77yJCiAgICBkb3dubG9hZHMgPSB7fQogICAgIyDmjInlpKnvvJpkYXkgLT4ge3B2OmludCwgZG93bmxvYWRzOmRpY3R9CiAgICBwZXJfZGF5ID0ge30KCiAgICBmb3IgZSBpbiBldmVudHM6CiAgICAgICAgaWYgbm90IGlzaW5zdGFuY2UoZSwgZGljdCk6CiAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgZXR5cGUgPSBlLmdldCgndHlwZScpCiAgICAgICAgdHMgPSBlLmdldCgndHMnKQogICAgICAgIGRheSA9IGRheV9vZih0cywgZS5nZXQoJ2RheScpKQogICAgICAgIHBheWxvYWQgPSBlLmdldCgncGF5bG9hZCcpIG9yIHt9CiAgICAgICAgaWYgZXR5cGUgPT0gJ2Rvd25sb2FkJzoKICAgICAgICAgICAgYmlkID0gcGF5bG9hZC5nZXQoJ2Jvb2tJZCcpIG9yIHBheWxvYWQuZ2V0KCdib29rJykKICAgICAgICAgICAgaWYgYmlkOgogICAgICAgICAgICAgICAgZG93bmxvYWRzW2JpZF0gPSBkb3dubG9hZHMuZ2V0KGJpZCwgMCkgKyAxCiAgICAgICAgICAgIGlmIGRheToKICAgICAgICAgICAgICAgIGQgPSBwZXJfZGF5LnNldGRlZmF1bHQoZGF5LCB7J3B2JzogMCwgJ2Rvd25sb2Fkcyc6IHt9fSkKICAgICAgICAgICAgICAgIGRbJ2Rvd25sb2FkcyddW2JpZF0gPSBkWydkb3dubG9hZHMnXS5nZXQoYmlkLCAwKSArIDEKICAgICAgICBlbGlmIGV0eXBlID09ICdwdic6CiAgICAgICAgICAgIGlmIGRheToKICAgICAgICAgICAgICAgIGQgPSBwZXJfZGF5LnNldGRlZmF1bHQoZGF5LCB7J3B2JzogMCwgJ2Rvd25sb2Fkcyc6IHt9fSkKICAgICAgICAgICAgICAgIGRbJ3B2J10gKz0gMQoKICAgICMg5Y+q5L+d55WZIGxvb2tiYWNrX2RheXMg5YaF55qE5aSpCiAgICB0b2RheSA9IGRhdGV0aW1lLmRhdGUudG9kYXkoKS5pc29mb3JtYXQoKQogICAgY3V0b2ZmID0gKGRhdGV0aW1lLmRhdGUudG9kYXkoKSAtIGRhdGV0aW1lLnRpbWVkZWx0YShkYXlzPWxvb2tiYWNrX2RheXMpKS5pc29mb3JtYXQoKQogICAga2VlcF9kYXlzID0ge2Q6IHYgZm9yIGQsIHYgaW4gcGVyX2RheS5pdGVtcygpIGlmIGN1dG9mZiA8PSBkIDw9IHRvZGF5fQoKICAgIG9zLm1ha2VkaXJzKEFHR19ESVIsIGV4aXN0X29rPVRydWUpCiAgICAjIOWGmSBkb3dubG9hZHMuanNvbu+8iOWFqOmHj+e0r+iuoe+8iQogICAgd2l0aCBvcGVuKG9zLnBhdGguam9pbihBR0dfRElSLCAnZG93bmxvYWRzLmpzb24nKSwgJ3cnLCBlbmNvZGluZz0ndXRmLTgnKSBhcyBmOgogICAgICAgIGpzb24uZHVtcCh7CiAgICAgICAgICAgICd0b3RhbCc6IHN1bShkb3dubG9hZHMudmFsdWVzKCkpLAogICAgICAgICAgICAnZG93bmxvYWRzJzogZG93bmxvYWRzLAogICAgICAgICAgICAndXBkYXRlZF9hdCc6IHRvZGF5LAogICAgICAgIH0sIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCiAgICAjIOWGmSBhZ2cvPGRheT4uanNvbu+8iOaMieWkqe+8jOS7heS/neeVmei/kSBsb29rYmFjayDlpKnvvIkKICAgIGZvciBkLCB2IGluIGtlZXBfZGF5cy5pdGVtcygpOgogICAgICAgIHdpdGggb3Blbihvcy5wYXRoLmpvaW4oQUdHX0RJUiwgZCArICcuanNvbicpLCAndycsIGVuY29kaW5nPSd1dGYtOCcpIGFzIGY6CiAgICAgICAgICAgIGpzb24uZHVtcCh7J3B2Jzogdi5nZXQoJ3B2JywgMCksICdkb3dubG9hZHMnOiB2LmdldCgnZG93bmxvYWRzJywge30pfSwKICAgICAgICAgICAgICAgICAgICAgIGYsIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpCiAgICBwcmludCgnYWdnIOaxh+aAu+WujOaIkDog5LiL6L2957Sv6K6hICVkIOasoSAvICVkIOmDqOWFuOexjSwg6L+RICVkIOWkqSAlZCDlpKnmnInkuovku7YnICUgKAogICAgICAgIHN1bShkb3dubG9hZHMudmFsdWVzKCkpLCBsZW4oZG93bmxvYWRzKSwgbG9va2JhY2tfZGF5cywgbGVuKGtlZXBfZGF5cykpKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBhcCA9IGFyZ3BhcnNlLkFyZ3VtZW50UGFyc2VyKCkKICAgIGFwLmFkZF9hcmd1bWVudCgnLS1sb29rYmFjay1kYXlzJywgdHlwZT1pbnQsIGRlZmF1bHQ9MTQpCiAgICBhcmdzID0gYXAucGFyc2VfYXJncygpCiAgICBhZ2dyZWdhdGUoYXJncy5sb29rYmFja19kYXlzKQo=
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""第79步：统计汇总。
+
+把 stats/pending/ 下的事件 JSON（前端 fireStat 落下来的）按 天 / 类型 / bookId
+汇总成 stats/agg/<day>.json 与 stats/agg/downloads.json，供前端「统计面板」直接读。
+
+设计原则：
+- 纯标准库，无第三方依赖（GitHub Actions ubuntu-latest 直接跑）。
+- 事件文件是前端 fire-and-forget 写进来的，格式 {type, ts, day, payload:{bookId?}}。
+- pending/ 里的文件处理完后保留（不删，留作审计），agg/ 是幂等重算的派生层。
+- 隐私：只记录次数，不记录任何用户身份；事件里也不带 IP / cookie。
+"""
+import json, os, glob, re, argparse, datetime
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+PENDING_DIR = os.path.join(ROOT, 'data', 'stats', 'pending')
+AGG_DIR = os.path.join(ROOT, 'data', 'stats', 'agg')
+
+
+def load_events():
+    """读 pending/ 下所有 .json，返回事件列表（坏文件跳过）。"""
+    evts = []
+    if not os.path.isdir(PENDING_DIR):
+        return evts
+    for fn in glob.glob(os.path.join(PENDING_DIR, '*.json')):
+        try:
+            with open(fn, 'r', encoding='utf-8') as f:
+                txt = f.read().strip()
+            if not txt:
+                continue
+            # 允许一个文件里是单对象或 JSON 数组
+            obj = json.loads(txt)
+            if isinstance(obj, list):
+                evts.extend(obj)
+            else:
+                evts.append(obj)
+        except Exception as e:
+            print('  [跳过坏文件] %s: %s' % (os.path.basename(fn), e))
+    return evts
+
+
+def day_of(ts, fallback_day):
+    """事件里 day 字段优先，其次从 ts ISO 解析，最后 fallback。"""
+    if ts and re.match(r'^\d{4}-\d{2}-\d{2}$', str(ts)):
+        return ts[:10]
+    if fallback_day and re.match(r'^\d{4}-\d{2}-\d{2}$', str(fallback_day)):
+        return fallback_day
+    return None
+
+
+def aggregate(lookback_days):
+    events = load_events()
+    print('pending 事件总数: %d' % len(events))
+
+    # 全量下载计数（bookId -> 次数）
+    downloads = {}
+    # 按天：day -> {pv:int, downloads:dict}
+    per_day = {}
+
+    for e in events:
+        if not isinstance(e, dict):
+            continue
+        etype = e.get('type')
+        ts = e.get('ts')
+        day = day_of(ts, e.get('day'))
+        payload = e.get('payload') or {}
+        if etype == 'download':
+            bid = payload.get('bookId') or payload.get('book')
+            if bid:
+                downloads[bid] = downloads.get(bid, 0) + 1
+            if day:
+                d = per_day.setdefault(day, {'pv': 0, 'downloads': {}})
+                d['downloads'][bid] = d['downloads'].get(bid, 0) + 1
+        elif etype == 'pv':
+            if day:
+                d = per_day.setdefault(day, {'pv': 0, 'downloads': {}})
+                d['pv'] += 1
+
+    # 只保留 lookback_days 内的天
+    today = datetime.date.today().isoformat()
+    cutoff = (datetime.date.today() - datetime.timedelta(days=lookback_days)).isoformat()
+    keep_days = {d: v for d, v in per_day.items() if cutoff <= d <= today}
+
+    os.makedirs(AGG_DIR, exist_ok=True)
+    # 写 downloads.json（全量累计）
+    with open(os.path.join(AGG_DIR, 'downloads.json'), 'w', encoding='utf-8') as f:
+        json.dump({
+            'total': sum(downloads.values()),
+            'downloads': downloads,
+            'updated_at': today,
+        }, f, ensure_ascii=False, indent=2)
+    # 写 agg/<day>.json（按天，仅保留近 lookback 天）
+    for d, v in keep_days.items():
+        with open(os.path.join(AGG_DIR, d + '.json'), 'w', encoding='utf-8') as f:
+            json.dump({'pv': v.get('pv', 0), 'downloads': v.get('downloads', {})},
+                      f, ensure_ascii=False, indent=2)
+    print('agg 汇总完成: 下载累计 %d 次 / %d 部典籍, 近 %d 天 %d 天有事件' % (
+        sum(downloads.values()), len(downloads), lookback_days, len(keep_days)))
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--lookback-days', type=int, default=14)
+    args = ap.parse_args()
+    aggregate(args.lookback_days)

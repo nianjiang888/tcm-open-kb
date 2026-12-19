@@ -1,1 +1,66 @@
-Ly8g56ysNznmraXvvJrnu5/orqHkuovku7blhaXlj6PvvIhDbG91ZGZsYXJlIFdvcmtlcu+8iQovLyDop5LoibLvvJrmjqXmlLbliY3nq68gZmlyZVN0YXQg55qEIFBPU1TvvIzmiorkuovku7YgYXBwZW5kIOi/myBHaXRIdWIg5LuT5bqTIHN0YXRzL3BlbmRpbmcvPGRheT4uanNvbuOAggovLyDpg6jnvbLvvJpjbG91ZGZsYXJpZnkgLyB3cmFuZ2xlcu+8jOiuvuS4pOS4qiBzZWNyZXTvvJoKLy8gICBSRVBPID0gbmlhbmppYW5nODg4L3RjbS1vcGVuLWtiCi8vICAgR0hfVE9LRU4gPSDkuIDkuKrmnIkgcmVwbyDlhpnmnYPpmZDnmoQgUEFU77yIZ2l0aHViX3BhdF8uLi4g5oiWIGdocF8uLi7vvIkKLy8g56uv54K577yaUE9TVCAvZXZlbnQgIGJvZHk6IHt0eXBlOidwdid8J2Rvd25sb2FkJywgYm9va0lkP30KLy8g6L+U5Zue77yaMjA0IE5vIENvbnRlbnTvvIhmaXJlLWFuZC1mb3JnZXTvvIzliY3nq6/kuI3lhbPlv4Pnu5PmnpzvvIkKLy8g5bmC562J77ya5q+P5qyhIFBPU1Qg6K+75b2T5YmNIHBlbmRpbmcg5paH5Lu2IOKGkiDov73liqAg4oaSIOWGmeWbnu+8m+W5tuWPkeWGmeacieaegeWwj+amgueOh+S4ouS4gOadoe+8jAovLyAgICAgIOWvuSLorqHmlbAi5Zy65pmv5Y+v5o6l5Y+X77yI5Lii5Yeg5p2h5LiN5b2x5ZON6LaL5Yq/77yJ44CC6KaB57ud5a+55LiN5Lii5Y+v5YqgIEtWIOe8k+WGsu+8jOWFiOS4jeS4iuOAggoKY29uc3QgR0ggPSAnaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbSc7CgpleHBvcnQgZGVmYXVsdCB7CiAgYXN5bmMgZmV0Y2gocmVxLCBlbnYpIHsKICAgIGNvbnN0IHVybCA9IG5ldyBVUkwocmVxLnVybCk7CiAgICBpZiAocmVxLm1ldGhvZCA9PT0gJ09QVElPTlMnIHx8IHVybC5wYXRobmFtZSA9PT0gJy8nKSB7CiAgICAgIHJldHVybiBuZXcgUmVzcG9uc2UoJ3RjbS1zdGF0cy1lbmRwb2ludCBvaycsIHsKICAgICAgICBoZWFkZXJzOiB7ICdBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4nOiAnKicsICdBY2Nlc3MtQ29udHJvbC1BbGxvdy1NZXRob2RzJzogJ1BPU1QsIE9QVElPTlMnLCAnQWNjZXNzLUNvbnRyb2wtQWxsb3ctSGVhZGVycyc6ICdDb250ZW50LVR5cGUnIH0sCiAgICAgIH0pOwogICAgfQogICAgaWYgKHVybC5wYXRobmFtZSAhPT0gJy9ldmVudCcgfHwgcmVxLm1ldGhvZCAhPT0gJ1BPU1QnKSB7CiAgICAgIHJldHVybiBuZXcgUmVzcG9uc2UoJ25vdCBmb3VuZCcsIHsgc3RhdHVzOiA0MDQgfSk7CiAgICB9CiAgICB0cnkgewogICAgICBsZXQgYm9keTsKICAgICAgdHJ5IHsgYm9keSA9IGF3YWl0IHJlcS5qc29uKCk7IH0gY2F0Y2ggKGUpIHsgYm9keSA9IHt9OyB9CiAgICAgIGNvbnN0IGV0eXBlID0gKHR5cGVvZiBib2R5LnR5cGUgPT09ICdzdHJpbmcnICYmIGJvZHkudHlwZSA9PT0gJ2Rvd25sb2FkJykgPyAnZG93bmxvYWQnIDogJ3B2JzsKICAgICAgY29uc3QgYm9va0lkID0gKGV0eXBlID09PSAnZG93bmxvYWQnICYmIGJvZHkuYm9va0lkKSA/IFN0cmluZyhib2R5LmJvb2tJZCkuc2xpY2UoMCwgMzIpIDogdW5kZWZpbmVkOwogICAgICBjb25zdCBldiA9IHsgdHlwZTogZXR5cGUsIHRzOiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksIGRheTogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLnNsaWNlKDAsIDEwKSwgcGF5bG9hZDoge30gfTsKICAgICAgaWYgKGJvb2tJZCkgZXYucGF5bG9hZC5ib29rSWQgPSBib29rSWQ7CgogICAgICBjb25zdCByZXBvID0gZW52LlJFUE87CiAgICAgIGNvbnN0IGRheSA9IGV2LmRheTsKICAgICAgY29uc3QgcGF0aCA9ICdkYXRhL3N0YXRzL3BlbmRpbmcvJyArIGRheSArICcuanNvbic7CiAgICAgIGNvbnN0IGhlYWRlcnMgPSB7CiAgICAgICAgJ0F1dGhvcml6YXRpb24nOiAnQmVhcmVyICcgKyBlbnYuR0hfVE9LRU4sCiAgICAgICAgJ0FjY2VwdCc6ICdhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24nLAogICAgICAgICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbicsCiAgICAgICAgJ1VzZXItQWdlbnQnOiAndGNtLXN0YXRzLWVuZHBvaW50JywKICAgICAgfTsKICAgICAgLy8g6K+7546w5pyJIHBlbmRpbmcg5paH5Lu2CiAgICAgIGxldCBleGlzdGluZyA9IFtdOwogICAgICBjb25zdCBnb3QgPSBhd2FpdCBmZXRjaChHSCArICcvcmVwb3MvJyArIHJlcG8gKyAnL2NvbnRlbnRzLycgKyBwYXRoLCB7IGhlYWRlcnMsIG1ldGhvZDogJ0dFVCcgfSk7CiAgICAgIGlmIChnb3Qub2spIHsKICAgICAgICBjb25zdCBqID0gYXdhaXQgZ290Lmpzb24oKTsKICAgICAgICBpZiAoai5jb250ZW50KSB7CiAgICAgICAgICBjb25zdCB0eHQgPSBhdG9iKGouY29udGVudCk7CiAgICAgICAgICB0cnkgeyBleGlzdGluZyA9IEpTT04ucGFyc2UodHh0KSB8fCBbXTsgfSBjYXRjaCAoZSkgeyBleGlzdGluZyA9IFtdOyB9CiAgICAgICAgICBpZiAoIUFycmF5LmlzQXJyYXkoZXhpc3RpbmcpKSBleGlzdGluZyA9IFtleGlzdGluZ107CiAgICAgICAgfQogICAgICB9CiAgICAgIGV4aXN0aW5nLnB1c2goZXYpOwogICAgICAvLyDpmLLohqjog4DvvJrljZXmlofku7bkv53nlZnmnIDov5EgMjAwMDAg5p2hCiAgICAgIGlmIChleGlzdGluZy5sZW5ndGggPiAyMDAwMCkgZXhpc3RpbmcgPSBleGlzdGluZy5zbGljZShleGlzdGluZy5sZW5ndGggLSAyMDAwMCk7CiAgICAgIGNvbnN0IGI2NCA9IGJ0b2EodW5lc2NhcGUoZW5jb2RlVVJJQ29tcG9uZW50KEpTT04uc3RyaW5naWZ5KGV4aXN0aW5nLCBudWxsLCAxKSkpKTsKICAgICAgY29uc3QgcHV0ID0gYXdhaXQgZmV0Y2goR0ggKyAnL3JlcG9zLycgKyByZXBvICsgJy9jb250ZW50cy8nICsgcGF0aCwgewogICAgICAgIG1ldGhvZDogJ1BVVCcsIGhlYWRlcnMsCiAgICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBjb250ZW50OiBiNjQsIG1lc3NhZ2U6ICdzdGF0czogYXBwZW5kIGV2ZW50ICcgKyBkYXkgKyAnICgnICsgZXhpc3RpbmcubGVuZ3RoICsgJyknIH0pLAogICAgICB9KTsKICAgICAgLy8g5LiN6Zi75pat77ya5YaZ5aSx6LSl5Lmf6L+U5ZueIDIwNO+8iOWJjeerryBmaXJlLWFuZC1mb3JnZXTvvIzkuKLkuoblsLHkuKLkuobvvIkKICAgICAgcmV0dXJuIG5ldyBSZXNwb25zZShudWxsLCB7IHN0YXR1czogMjA0LCBoZWFkZXJzOiB7ICdBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4nOiAnKicgfSB9KTsKICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgcmV0dXJuIG5ldyBSZXNwb25zZShudWxsLCB7IHN0YXR1czogMjA0LCBoZWFkZXJzOiB7ICdBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4nOiAnKicgfSB9KTsKICAgIH0KICB9LAp9Owo=
+// 第79步：统计事件入口（Cloudflare Worker）
+// 角色：接收前端 fireStat 的 POST，把事件 append 进 GitHub 仓库 stats/pending/<day>.json。
+// 部署：cloudflarify / wrangler，设两个 secret：
+//   REPO = nianjiang888/tcm-open-kb
+//   GH_TOKEN = 一个有 repo 写权限的 PAT（github_pat_... 或 ghp_...）
+// 端点：POST /event  body: {type:'pv'|'download', bookId?}
+// 返回：204 No Content（fire-and-forget，前端不关心结果）
+// 幂等：每次 POST 读当前 pending 文件 → 追加 → 写回；并发写有极小概率丢一条，
+//      对"计数"场景可接受（丢几条不影响趋势）。要绝对不丢可加 KV 缓冲，先不上。
+
+const GH = 'https://api.github.com';
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    if (req.method === 'OPTIONS' || url.pathname === '/') {
+      return new Response('tcm-stats-endpoint ok', {
+        headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods': 'POST, OPTIONS', 'Access-Control-Allow-Headers': 'Content-Type' },
+      });
+    }
+    if (url.pathname !== '/event' || req.method !== 'POST') {
+      return new Response('not found', { status: 404 });
+    }
+    try {
+      let body;
+      try { body = await req.json(); } catch (e) { body = {}; }
+      const etype = (typeof body.type === 'string' && body.type === 'download') ? 'download' : 'pv';
+      const bookId = (etype === 'download' && body.bookId) ? String(body.bookId).slice(0, 32) : undefined;
+      const ev = { type: etype, ts: new Date().toISOString(), day: new Date().toISOString().slice(0, 10), payload: {} };
+      if (bookId) ev.payload.bookId = bookId;
+
+      const repo = env.REPO;
+      const day = ev.day;
+      const path = 'data/stats/pending/' + day + '.json';
+      const headers = {
+        'Authorization': 'Bearer ' + env.GH_TOKEN,
+        'Accept': 'application/vnd.github+json',
+        'Content-Type': 'application/json',
+        'User-Agent': 'tcm-stats-endpoint',
+      };
+      // 读现有 pending 文件
+      let existing = [];
+      const got = await fetch(GH + '/repos/' + repo + '/contents/' + path, { headers, method: 'GET' });
+      if (got.ok) {
+        const j = await got.json();
+        if (j.content) {
+          const txt = atob(j.content);
+          try { existing = JSON.parse(txt) || []; } catch (e) { existing = []; }
+          if (!Array.isArray(existing)) existing = [existing];
+        }
+      }
+      existing.push(ev);
+      // 防膨胀：单文件保留最近 20000 条
+      if (existing.length > 20000) existing = existing.slice(existing.length - 20000);
+      const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(existing, null, 1))));
+      const put = await fetch(GH + '/repos/' + repo + '/contents/' + path, {
+        method: 'PUT', headers,
+        body: JSON.stringify({ content: b64, message: 'stats: append event ' + day + ' (' + existing.length + ')' }),
+      });
+      // 不阻断：写失败也返回 204（前端 fire-and-forget，丢了就丢了）
+      return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': '*' } });
+    } catch (e) {
+      return new Response(null, { status: 204, headers: { 'Access-Control-Allow-Origin': '*' } });
+    }
+  },
+};
